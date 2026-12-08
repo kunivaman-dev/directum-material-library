@@ -1,11 +1,11 @@
 {
   "version": 1,
   "summary": {
-    "icons": 238,
-    "families": 190,
+    "icons": 239,
+    "families": 191,
     "standalone": 48,
-    "variants": 1188,
-    "mono": 190
+    "variants": 1194,
+    "mono": 191
   },
   "icons": {
     "5699:14924": {
@@ -8567,6 +8567,58 @@
         }
       }
     },
+    "16999:14987": {
+      "name": "Транспортная накладная",
+      "title": "Транспортная накладная",
+      "category": "Документы",
+      "keywords": [
+        "ЭТРН"
+      ],
+      "variants": {
+        "16999:14988": {
+          "label": "base",
+          "width": 56,
+          "height": 56,
+          "file": "assets/variants/16999-14988.svg",
+          "sha256": "489681f31897df32bdf47d21d75f3f4f915f0d15d348fba5c28ad5eca53ddead"
+        },
+        "16999:15011": {
+          "label": "outline",
+          "width": 56,
+          "height": 56,
+          "file": "assets/variants/16999-15011.svg",
+          "sha256": "2df996c337ae07b2cc09b1206959304db171c7c405a48b2132896a628def7d05"
+        },
+        "16999:15033": {
+          "label": "small",
+          "width": 24,
+          "height": 24,
+          "file": "assets/variants/16999-15033.svg",
+          "sha256": "c0a3ce6987657c9c202fb23afc8c57cee4196c4eaeea71c23d7bc24efdba42c3"
+        },
+        "16999:15044": {
+          "label": "small-outline",
+          "width": 24,
+          "height": 24,
+          "file": "assets/variants/16999-15044.svg",
+          "sha256": "f97b7378c29703f83fa4c028f58503aa2aba9aa1682c3f1bcab31b0d1c55378e"
+        },
+        "16999:15055": {
+          "label": "mono",
+          "width": 24,
+          "height": 24,
+          "file": "assets/variants/16999-15055.svg",
+          "sha256": "a5aa13e42985a4548cd93362255be8b9580bca4afddcc69bbeb58f4ff23ddc27"
+        },
+        "16999:15066": {
+          "label": "3d",
+          "width": 56,
+          "height": 56,
+          "file": "assets/variants/16999-15066.svg",
+          "sha256": "bf9ac7cb84deb040b1562c95acd35e87f78e05820339c3846af0531b3b548d7f"
+        }
+      }
+    },
     "9758:11137": {
       "name": "Трейдинг",
       "title": "Трейдинг",
@@ -10981,5 +11033,5 @@
       }
     }
   },
-  "catalogSha256": "b796f13124beb0344c1e42083c98b0a3a078f9afb6bd689c1811e7cd32c2e224"
+  "catalogSha256": "f13c814716b1975bc3f17aaf9a0b36e36a7d65a5bc07c928401d567e7aa38c8b"
 }
