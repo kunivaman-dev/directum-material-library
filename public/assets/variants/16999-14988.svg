@@ -1,0 +1,24 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_16999_14988" fill="white"/>
+<mask id="stroke1_16999_14988" fill="white">
+<use xlink:href="#stroke0_16999_14988"/>
+</mask>
+<path d="M56 17.5L56 46C56 47.6569 54.6569 49 53 49L3 49C1.34314 49 -1.61022e-06 47.6569 -1.5378e-06 46L3.58141e-08 10C1.08237e-07 8.34314 1.34314 7 3 7L45.8182 7L56 17.5Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke1_16999_14988)"/>
+<path d="M54 18L45 18L45 9" fill="#FFD299" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M8 15H26" stroke-width="2" stroke-linecap="round" stroke="#1C2150"/>
+<mask id="stroke2_16999_14988" fill="white">
+<path d="M7 21C7 20.4477 7.44772 20 8 20H41C41.5523 20 42 20.4477 42 21V27C42 27.5523 41.5523 28 41 28H8C7.44772 28 7 27.5523 7 27V21Z"/>
+</mask>
+<rect x="7" y="20" width="35" height="8" rx="1" stroke-width="4" stroke="#1C2150" mask="url(#stroke2_16999_14988)"/>
+<mask id="stroke3_16999_14988" fill="white">
+<path d="M28 21C28 20.4477 28.4477 20 29 20H41C41.5523 20 42 20.4477 42 21V27C42 27.5523 41.5523 28 41 28H29C28.4477 28 28 27.5523 28 27V21Z"/>
+</mask>
+<rect x="28" y="20" width="14" height="8" rx="1" stroke-width="4" stroke="#1C2150" mask="url(#stroke3_16999_14988)"/>
+<path d="M43.4775 37H37C35.8954 37 35 37.8954 35 39V44C35 45.1046 34.1046 46 33 46L18 46C16.8954 46 16 46.8954 16 48V48.9479C16 50.0511 16.8933 50.9459 17.9965 50.9479L45.9965 50.9965C47.1024 50.9984 48 50.1024 48 48.9965V44.4411C48 44.1505 47.9367 43.8634 47.8145 43.5998L45.2919 38.1588C44.9643 37.4522 44.2563 37 43.4775 37Z" fill="#FFD299" stroke-width="2" stroke="#1C2150"/>
+<circle cx="40.5" cy="50.5" r="3.5" fill="white" stroke-width="2" stroke="#1C2150"/>
+<circle cx="22.5" cy="50.5" r="3.5" fill="white" stroke-width="2" stroke="#1C2150"/>
+<rect x="13" y="32" width="22" height="14" rx="2" fill="#FFD299" stroke-width="2" stroke="#FF8000"/>
+<defs>
+<path id="stroke0_16999_14988" d="M53 49C54.6569 49 56 47.6569 56 46L56 17.5L45.8182 7L3 7C1.34314 7 1.77717e-06 8.34314 1.70474e-06 10L1.31134e-07 46C5.87108e-08 47.6569 1.34314 49 3 49L53 49Z"/>
+</defs>
+</svg>
