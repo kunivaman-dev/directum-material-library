@@ -36,9 +36,15 @@ assert.strictEqual(pages.url, 'https://directum-icon-library.kunivaman.chatgpt.s
 assert.strictEqual(pages.options.method, 'POST');
 assert.strictEqual(pages.options.headers['content-type'], 'application/json');
 
+const gitlab = analyticsRequest('design.directum.ru');
+assert.strictEqual(gitlab.url, 'https://directum-icon-library.kunivaman.chatgpt.site/api/events');
+assert.strictEqual(gitlab.options.method, 'POST');
+assert.strictEqual(gitlab.options.headers['content-type'], 'application/json');
+
 const route = fs.readFileSync('app/api/events/route.ts', 'utf8');
 assert(route.includes('export async function OPTIONS'), 'events API must handle CORS preflight');
 assert(route.includes('https://directum-design.desserg.ru'), 'events API must allow the GitHub Pages domain');
+assert(route.includes('https://design.directum.ru'), 'events API must allow the GitLab-backed site');
 assert(route.includes('!allowedOrigins.has(origin)'), 'events API must reject unknown origins');
 
-console.log('Analytics routing for Sites and GitHub Pages: passed');
+console.log('Analytics routing for Sites, GitHub Pages and Directum mirror: passed');

@@ -16,6 +16,7 @@ const allowedEvents = new Set([
 const allowedOrigins = new Set([
   "https://directum-icon-library.kunivaman.chatgpt.site",
   "https://directum-design.desserg.ru",
+  "https://design.directum.ru",
 ]);
 
 function corsHeaders(request: Request) {

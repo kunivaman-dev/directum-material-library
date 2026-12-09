@@ -18,8 +18,10 @@ flowchart LR
   V --> H["GitHub mirror"]
   H --> G["GitHub Pages"]
   V --> L["GitLab source mirror"]
+  L --> I["design.directum.ru"]
   W --> D[("D1: обезличенная аналитика")]
   G -->|"события и динамические SVG"| W
+  I -->|"события"| W
 ```
 
 Один исходный коммит обслуживает две публичные площадки и два зеркала:
@@ -30,8 +32,8 @@ flowchart LR
   `https://directum-design.desserg.ru/`. Для функций, которым нужен сервер,
   оно обращается к каноническому Sites-приложению.
 - **GitLab** — внутреннее зеркало исходного кода в проекте
-  `sergey-kunaev/directum-design-materials`; отдельного runtime и публичного
-  домена у него нет.
+  `sergey-kunaev/directum-design-materials`, из которого публикуется
+  `https://design.directum.ru/`. События аналитики поступают в Sites API.
 
 ## Технологический стек
 
@@ -73,8 +75,8 @@ flowchart LR
 в формате Figma node id. Одноцветные варианты перекрашиваются отдельно от
 двухцветных.
 
-`/api/events` ограничивает размер и тип запроса, список событий и CORS двумя
-публичными доменами. Сырые IP-адреса, user-agent, cookie и идентификаторы
+`/api/events` ограничивает размер и тип запроса, список событий и CORS тремя
+доменами каталога (Sites, GitHub Pages и `design.directum.ru`). Сырые IP-адреса, user-agent, cookie и идентификаторы
 посетителей не сохраняются. Текст запроса записывается только для нулевой
 поисковой выдачи.
 
@@ -85,8 +87,8 @@ flowchart LR
 цвет. `db/dashboard.ts` строит агрегаты за 7, 30 и 90 дней.
 
 Доступ к `/analytics` проверяется через ChatGPT-auth заголовки и секрет
-`DASHBOARD_OWNER_EMAIL`. GitHub Pages не имеет прямого доступа к D1 и отправляет
-события в Sites API.
+`DASHBOARD_OWNER_EMAIL`. GitHub Pages и зеркало `design.directum.ru` не имеют
+прямого доступа к D1 и отправляют события в Sites API.
 
 ## Источники данных
 
@@ -175,8 +177,9 @@ GitLab-проект `sergey-kunaev/directum-design-materials` хранит ве�
 точное зеркало канонического исходника. Для push используется проектный токен
 с минимальным scope `write_repository`, сохранённый в системной связке ключей.
 `scripts/gitlab-askpass.sh` передаёт Git токен без записи секрета в репозиторий.
-GitLab не собирает собственную копию сайта: `.gitlab-ci.yml` отключает Auto
-DevOps, чтобы зеркало не запускало дублирующий pipeline.
+Из зеркала GitLab публикуется сайт `design.directum.ru`. Локальный
+`.gitlab-ci.yml` отключает Auto DevOps. Настройки внешней публикации
+управляются отдельно.
 
 ## Проверки
 
