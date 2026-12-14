@@ -220,7 +220,10 @@ async function renderPng(variant, choice){
   const viewBox=(svg.getAttribute('viewBox')||'').trim().split(/[\s,]+/).map(Number);
   const sourceWidth=svg.width.baseVal.value||viewBox[2]||variant.width;
   const sourceHeight=svg.height.baseVal.value||viewBox[3]||variant.height;
-  const scale=choice==='original'?1:choice==='original-2x'?2:Number(choice)/Math.max(sourceWidth,sourceHeight);
+  const originalScale=choice.match(/^original-(2|4|8)x$/);
+  const scale=originalScale
+    ? Number(originalScale[1])
+    : choice==='original'?1:Number(choice)/Math.max(sourceWidth,sourceHeight);
   const width=Math.max(1,Math.round(sourceWidth*scale));
   const height=Math.max(1,Math.round(sourceHeight*scale));
   if(!svg.hasAttribute('viewBox'))svg.setAttribute('viewBox',`0 0 ${sourceWidth} ${sourceHeight}`);

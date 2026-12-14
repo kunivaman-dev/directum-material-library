@@ -99,7 +99,17 @@
         </select>
       </fieldset>
       <label class="size-control">Размер PNG
-        <select id="png-size"><option value="original">Исходный размер (1×)</option><option value="original-2x" selected>Исходный размер ×2</option><option value="56">56 px</option><option value="112">112 px</option><option value="256">256 px</option><option value="512">512 px</option></select>
+        <select id="png-size">
+          <option value="original">Исходный размер (1×)</option>
+          <option value="original-2x">Исходный размер ×2</option>
+          <option value="original-4x">Исходный размер ×4</option>
+          <option value="original-8x" selected>Исходный размер ×8</option>
+          <option value="56">56 px</option>
+          <option value="112">112 px</option>
+          <option value="256">256 px</option>
+          <option value="512">512 px</option>
+          <option value="1024">1024 px</option>
+        </select>
       </label>
       <div class="download-row">
         <button id="download-svg" class="button primary" type="button">Скачать SVG</button>
@@ -124,7 +134,7 @@
   </dialog>
 
   <script src="catalog.js"></script>
-  <script src="app.js?v=22"></script>
+  <script src="app.js?v=23"></script>
   <script src="analytics.js?v=3"></script>
 </body>
 </html>
