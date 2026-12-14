@@ -9,7 +9,7 @@
   <meta name="description" content="Фирменные иконки Directum: поиск, просмотр и скачивание в SVG и PNG.">
   <title>Иконки Directum</title>
   <link rel="icon" type="image/svg+xml" href="assets/directum-site-mark.svg">
-  <link rel="stylesheet" href="styles.css?v=27">
+  <link rel="stylesheet" href="styles.css?v=28">
   <link rel="stylesheet" href="theme.css?v=77">
   <script src="theme.js?v=75"></script>
 </head>
@@ -99,7 +99,7 @@
         </select>
       </fieldset>
       <label class="size-control">Размер PNG
-        <select id="png-size"><option value="original">Исходный размер</option><option value="56">56 px</option><option value="112">112 px</option><option value="256">256 px</option><option value="512">512 px</option></select>
+        <select id="png-size"><option value="original">Исходный размер (1×)</option><option value="original-2x" selected>Исходный размер ×2</option><option value="56">56 px</option><option value="112">112 px</option><option value="256">256 px</option><option value="512">512 px</option></select>
       </label>
       <div class="download-row">
         <button id="download-svg" class="button primary" type="button">Скачать SVG</button>
@@ -109,6 +109,10 @@
         <button id="copy-svg" class="icon-button" type="button" aria-label="Копировать SVG" title="Копировать SVG">
           <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg>
           <span class="action-label">Копировать SVG</span>
+        </button>
+        <button id="copy-png" class="icon-button" type="button" aria-label="Копировать PNG" title="Копировать PNG">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg>
+          <span class="action-label">Копировать PNG</span>
         </button>
         <button id="copy-link" class="icon-button" type="button" aria-label="Копировать ссылку" title="Копировать ссылку">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.07.07l2-2a5 5 0 0 0-7.07-7.07l-1.15 1.15"/><path d="M14 11a5 5 0 0 0-7.07-.07l-2 2A5 5 0 0 0 12 20l1.15-1.15"/></svg>
@@ -120,7 +124,7 @@
   </dialog>
 
   <script src="catalog.js"></script>
-  <script src="app.js?v=21"></script>
+  <script src="app.js?v=22"></script>
   <script src="analytics.js?v=3"></script>
 </body>
 </html>

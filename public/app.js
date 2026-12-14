@@ -210,32 +210,60 @@ async function downloadSvg(icon){
     status.textContent='SVG скачан.';
   }catch{status.textContent='Не удалось скачать SVG. Попробуйте ещё раз.'}
 }
-async function downloadPng(icon){
-  const variant=currentVariant;
-  const choice=document.querySelector('#png-size').value;
-  const button=document.querySelector('#download-png');
-  button.disabled=true;status.textContent='Подготавливаем PNG…';
-  let url;
+async function renderPng(variant, choice){
+  const source=await paletteSource(variant);
+  const response=await fetch(source);
+  if(!response.ok)throw new Error('Asset unavailable');
+
+  const svg=new DOMParser().parseFromString(await response.text(),'image/svg+xml').documentElement;
+  if(svg.localName!=='svg'||svg.querySelector('parsererror'))throw new Error('Invalid SVG');
+  const viewBox=(svg.getAttribute('viewBox')||'').trim().split(/[\s,]+/).map(Number);
+  const sourceWidth=svg.width.baseVal.value||viewBox[2]||variant.width;
+  const sourceHeight=svg.height.baseVal.value||viewBox[3]||variant.height;
+  const scale=choice==='original'?1:choice==='original-2x'?2:Number(choice)/Math.max(sourceWidth,sourceHeight);
+  const width=Math.max(1,Math.round(sourceWidth*scale));
+  const height=Math.max(1,Math.round(sourceHeight*scale));
+  if(!svg.hasAttribute('viewBox'))svg.setAttribute('viewBox',`0 0 ${sourceWidth} ${sourceHeight}`);
+  svg.setAttribute('width',width);
+  svg.setAttribute('height',height);
+
+  const vector=new XMLSerializer().serializeToString(svg);
+  const url=URL.createObjectURL(new Blob([vector],{type:'image/svg+xml'}));
   try{
-    const source=await paletteSource(variant);
-    const response=await fetch(source);
-    if(!response.ok)throw new Error('Asset unavailable');
-    url=URL.createObjectURL(await response.blob());
     const image=new Image();
     await new Promise((resolve,reject)=>{image.onload=resolve;image.onerror=reject;image.src=url});
-    const w=variant.width||image.naturalWidth,h=variant.height||image.naturalHeight;
-    const scale=choice==='original'?1:Number(choice)/Math.max(w,h);
     const canvas=document.createElement('canvas');
-    canvas.width=Math.max(1,Math.round(w*scale));canvas.height=Math.max(1,Math.round(h*scale));
-    canvas.getContext('2d').drawImage(image,0,0,canvas.width,canvas.height);
+    canvas.width=width;
+    canvas.height=height;
+    canvas.getContext('2d').drawImage(image,0,0);
     const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
     if(!blob)throw new Error('PNG export failed');
-    const png=URL.createObjectURL(blob);
-    download(png,icon.name+'-'+variant.label+'-'+canvas.width+'x'+canvas.height+'.png');
-    setTimeout(()=>URL.revokeObjectURL(png),1000);
-    status.textContent='PNG скачан.';
-  }catch{status.textContent='Не удалось скачать PNG. Попробуйте ещё раз или скачайте SVG.'}
-  finally{if(url)URL.revokeObjectURL(url);button.disabled=false}
+    return {blob,width,height};
+  }finally{URL.revokeObjectURL(url)}
+}
+async function exportPng(icon, copy){
+  const variant=currentVariant;
+  const choice=document.querySelector('#png-size').value;
+  const button=document.querySelector(copy?'#copy-png':'#download-png');
+  button.disabled=true;
+  status.textContent='Подготавливаем PNG…';
+  try{
+    if(copy){
+      if(typeof ClipboardItem==='undefined'||!navigator.clipboard?.write)throw new Error('Clipboard unavailable');
+      const png=renderPng(variant,choice).then(result=>result.blob);
+      // Start the clipboard write while the click still grants clipboard access.
+      await navigator.clipboard.write([new ClipboardItem({'image/png':png})]);
+      status.textContent='PNG скопирован.';
+    }else{
+      const {blob,width,height}=await renderPng(variant,choice);
+      const url=URL.createObjectURL(blob);
+      download(url,icon.name+'-'+variant.label+'-'+width+'x'+height+'.png');
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      status.textContent='PNG скачан.';
+    }
+  }catch{
+    status.textContent=copy?'Не удалось скопировать PNG. Попробуйте скачать файл.':'Не удалось скачать PNG. Попробуйте ещё раз или скачайте SVG.';
+  }finally{button.disabled=false}
 }
 document.querySelector('#variants').addEventListener('change',e=>{const variant=current?.variants[Number(e.target.value)];if(variant)setVariant(variant)});
 nav.addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;category=b.dataset.cat;renderNav();render();syncUrl(false)});
@@ -257,7 +285,8 @@ document.querySelector('.dialog-close').addEventListener('click',()=>dialog.clos
 dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 dialog.addEventListener('close',()=>{current=null;currentVariant=null;syncUrl(false)});
 document.querySelector('#download-svg').addEventListener('click',()=>current&&downloadSvg(current));
-document.querySelector('#download-png').addEventListener('click',()=>current&&downloadPng(current));
+document.querySelector('#download-png').addEventListener('click',()=>current&&exportPng(current,false));
+document.querySelector('#copy-png').addEventListener('click',()=>current&&exportPng(current,true));
 document.querySelector('#copy-svg').addEventListener('click',()=>current&&copySvg());
 document.querySelector('#copy-link').addEventListener('click',()=>current&&copyLink());
 document.querySelector('#reset').addEventListener('click',()=>{category='Все';search.value='';styleFilter.value='';renderNav();render();syncUrl(false);search.focus()});
