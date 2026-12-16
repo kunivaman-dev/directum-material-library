@@ -1,10 +1,19 @@
 <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect x="3" y="9" width="50" height="38" rx="3" fill="white" stroke="black" stroke-width="2"/>
-<path d="M13 30.5H32.5" stroke="black" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M13 26.5H32.5" stroke="black" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M13 34.5H26" stroke="black" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M13 16L43 16L43 20L13 20L13 16Z" stroke="black" stroke-width="2"/>
-<path d="M41.7764 37.4473C41.9007 37.5094 42.0456 37.5166 42.1758 37.4678L45.5 36.2207V43.1904L42.2236 41.5527C42.0829 41.4824 41.9171 41.4824 41.7764 41.5527L38.5 43.1904V35.8086L41.7764 37.4473Z" fill="white" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M42 27C44.7477 27 47 29.2523 47 32C47 34.7477 44.7477 37 42 37C39.2523 37 37 34.7477 37 32C37 29.2523 39.2523 27 42 27Z" stroke="black" stroke-width="2"/>
+<rect x="3" y="9" width="50" height="38" rx="3" fill="white" stroke-width="2" stroke="black"/>
+<path d="M13 30.5H32.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M13 26.5H32.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M13 34.5H26" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<mask id="stroke0_7869_11169" fill="white">
+<path d="M12 16L12 20C12 20.5523 12.4477 21 13 21L43 21C43.5523 21 44 20.5523 44 20L44 16C44 15.4477 43.5523 15 43 15L13 15C12.4477 15 12 15.4477 12 16Z"/>
+</mask>
+<path d="M12 20L12 16C12 15.4477 12.4477 15 13 15L43 15C43.5523 15 44 15.4477 44 16L44 20C44 20.5523 43.5523 21 43 21L13 21C12.4477 21 12 20.5523 12 20Z" stroke-width="4" stroke="black" mask="url(#stroke0_7869_11169)"/>
+<path d="M38 44V35L42 37L46 35.5V44L42 42L38 44Z" fill="white"/>
+<mask id="stroke1_7869_11169" fill="white">
+<path d="M38 44V35L42 37L46 35.5V44L42 42L38 44Z"/>
+</mask>
+<path d="M38 44V35L42 37L46 35.5V44L42 42L38 44Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black" mask="url(#stroke1_7869_11169)"/>
+<mask id="stroke2_7869_11169" fill="white">
+<path d="M48 32C48 35.3 45.3 38 42 38C38.7 38 36 35.3 36 32C36 28.7 38.7 26 42 26C45.3 26 48 28.7 48 32Z"/>
+</mask>
+<path d="M48 32C48 35.3 45.3 38 42 38C38.7 38 36 35.3 36 32C36 28.7 38.7 26 42 26C45.3 26 48 28.7 48 32Z" stroke-width="4" stroke="black" mask="url(#stroke2_7869_11169)"/>
 </svg>
-

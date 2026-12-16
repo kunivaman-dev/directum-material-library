@@ -1,9 +1,11 @@
 <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M35 37H53V1H23V14.5" stroke="black" stroke-width="2" stroke-dasharray="4 2"/>
-<path d="M7 15H27.0859L34 21.9141V52C34 53.1046 33.1046 54 32 54H7C5.89543 54 5 53.1046 5 52V17C5 15.8954 5.89543 15 7 15Z" stroke="black" stroke-width="2"/>
-<path d="M34 23L26 23L26 15" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10.5 39.5H28.5" stroke="black" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10.5 33.5H28.5" stroke="black" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10.5 45.5H28.5" stroke="black" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 37H37M23 14.5V12.25M23 10V5.5M23 3.25V1H25M27 1H31M33 1H37M39 1H43M45 1H49M51 1H53V3M53 5V9M53 11V15M53 17V21M53 23V27M53 29V33M53 35V37H51M49 37H45M43 37H39" stroke-width="2" stroke="black"/>
+<mask id="stroke0_5704_15674" fill="white">
+<path d="M7 55H32C33.6569 55 35 53.6569 35 52V21.5L27.5 14H7C5.34315 14 4 15.3431 4 17V52C4 53.6569 5.34315 55 7 55Z"/>
+</mask>
+<path d="M32 55H7C5.34315 55 4 53.6569 4 52V17C4 15.3431 5.34315 14 7 14H27.5L35 21.5V52C35 53.6569 33.6569 55 32 55Z" stroke-width="4" stroke="black" mask="url(#stroke0_5704_15674)"/>
+<path d="M34 23L26 23L26 15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M10.5 39.5H28.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M10.5 33.5H28.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M10.5 45.5H28.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 </svg>
-

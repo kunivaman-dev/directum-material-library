@@ -4,7 +4,6 @@
 <path d="M20 9C20 8.44772 19.5523 8 19 8H14C13.4477 8 13 8.44772 13 9V10C13 10.5523 13.4477 11 14 11H19C19.5523 11 20 10.5523 20 10V9Z" fill="#FF8000"/>
 <path d="M11 14C11 13.4477 10.5523 13 10 13H5C4.44772 13 4 13.4477 4 14V16C4 16.5523 4.44772 17 5 17H10C10.5523 17 11 16.5523 11 16V14Z" fill="#FF8000"/>
 <path d="M20 13C20 12.4477 19.5523 12 19 12H14C13.4477 12 13 12.4477 13 13V18C13 18.5523 13.4477 19 14 19H19C19.5523 19 20 18.5523 20 18V13Z" fill="#FF8000"/>
-<path d="M4.5 5.5H9.5" stroke="#1C2150" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M13.5 5.5H18.5" stroke="#1C2150" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.5 5.5H9.5" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M13.5 5.5H18.5" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
 </svg>
-

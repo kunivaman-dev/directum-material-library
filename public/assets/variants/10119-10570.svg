@@ -1,13 +1,31 @@
-<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <path d="M37 11V1L46 10V11H37Z" fill="black"/>
-<path d="M7 9H22.458C22.7273 9.00009 22.9848 9.1091 23.1729 9.30176L28.5625 14.8232L28.5645 14.8252L32.9521 19.2998C33.5724 19.9325 33.1242 20.9997 32.2383 21H5C4.44772 21 4 20.5523 4 20V12C4 10.3431 5.34315 9 7 9Z" fill="white" stroke="#1C2150" stroke-width="2"/>
-<rect x="4" y="15" width="48" height="36" rx="4" fill="white" stroke="#1C2150" stroke-width="2"/>
-<path d="M12 1H37.1045L46 9.32227V15H11V2C11 1.44772 11.4477 1 12 1Z" fill="white" stroke="#1C2150" stroke-width="2"/>
-<path d="M16 4.5H27" stroke="#1C2150" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 8.5H27" stroke="#1C2150" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M37 2V11H46.293" fill="#FFD299"/>
-<path d="M37 2V11H46.293" stroke="#1C2150" stroke-width="2" stroke-linejoin="round"/>
-<path d="M28 33.0205C28.8401 33.0205 29.5265 32.9704 30.2646 33.0264C30.9629 33.0793 31.5432 33.2236 32.0254 33.5371C32.9363 34.1294 33.9119 35.6236 33.9932 39.8203C33.2039 40.2223 31.2631 41 28 41C24.7369 41 22.7961 40.2223 22.0068 39.8203C22.0955 36.093 23.0496 34.5326 24.0264 33.8213C25.0752 33.0576 26.4411 33.0205 28 33.0205Z" fill="#FFD299" stroke="#FF8000" stroke-width="2"/>
-<path d="M28 25C30.1863 25 32 26.804 32 29C32 31.196 30.1863 33 28 33C25.8137 33 24 31.196 24 29C24 26.804 25.8137 25 28 25Z" fill="white" stroke="#FF8000" stroke-width="2"/>
+<use xlink:href="#stroke0_10119_10570" fill="white"/>
+<mask id="stroke1_10119_10570" fill="white">
+<use xlink:href="#stroke0_10119_10570"/>
+</mask>
+<path d="M29.2784 14.125L23.889 8.60306C23.5126 8.21744 22.9965 8 22.4577 8H7C4.79086 8 3 9.79086 3 12V20C3 21.1046 3.89543 22 5 22H32.2379C34.0103 22 34.9068 19.8653 33.666 18.5998L29.2784 14.125Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke1_10119_10570)"/>
+<rect x="4" y="15" width="48" height="36" rx="4" fill="white" stroke-width="2" stroke="#1C2150"/>
+<path d="M47 8.88889V16H10V2C10 0.895431 10.8954 0 12 0H37.5L47 8.88889Z" fill="white"/>
+<mask id="stroke2_10119_10570" fill="white">
+<path d="M47 8.88889V16H10V2C10 0.895431 10.8954 0 12 0H37.5L47 8.88889Z"/>
+</mask>
+<path d="M47 16V8.88889L37.5 0H12C10.8954 0 10 0.895431 10 2V16H47Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke2_10119_10570)"/>
+<path d="M16 4.5H27" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M16 8.5H27" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M37 2V11H46.293" fill="#FFD299" stroke-width="2" stroke-linejoin="round" stroke="#1C2150"/>
+<use xlink:href="#stroke3_10119_10570" fill="#FFD299"/>
+<mask id="stroke4_10119_10570" fill="white">
+<use xlink:href="#stroke3_10119_10570"/>
+</mask>
+<path d="M34.9958 39.8791C34.8511 31.2099 31.0045 32.0201 28 32.0201C25.0014 32.0201 21.1639 32.0485 21.0051 39.8807C20.9986 40.1988 21.1523 40.5018 21.4329 40.6518C22.2845 41.1067 24.4131 42 28 42C31.5869 42 33.7155 41.1067 34.5671 40.6518C34.8477 40.5018 35.0011 40.1972 34.9958 39.8791Z" stroke-width="4" stroke="#FF8000" mask="url(#stroke4_10119_10570)"/>
+<path d="M28 34C25.2632 34 23 31.75 23 29C23 26.25 25.2632 24 28 24C30.7368 24 33 26.25 33 29C33 31.75 30.7368 34 28 34Z" fill="white"/>
+<mask id="stroke5_10119_10570" fill="white">
+<path d="M28 34C25.2632 34 23 31.75 23 29C23 26.25 25.2632 24 28 24C30.7368 24 33 26.25 33 29C33 31.75 30.7368 34 28 34Z"/>
+</mask>
+<path d="M28 34C25.2632 34 23 31.75 23 29C23 26.25 25.2632 24 28 24C30.7368 24 33 26.25 33 29C33 31.75 30.7368 34 28 34Z" stroke-width="4" stroke="#FF8000" mask="url(#stroke5_10119_10570)"/>
+<defs>
+<path id="stroke0_10119_10570" d="M23.889 8.60306L29.2784 14.125L33.666 18.5998C34.9068 19.8653 34.0103 22 32.2379 22H5C3.89543 22 3 21.1046 3 20V12C3 9.79086 4.79086 8 7 8H22.4577C22.9965 8 23.5126 8.21744 23.889 8.60306Z"/>
+<path id="stroke3_10119_10570" d="M28 32.0201C31.0045 32.0201 34.8511 31.2099 34.9958 39.8791C35.0011 40.1972 34.8477 40.5018 34.5671 40.6518C33.7155 41.1067 31.5869 42 28 42C24.4131 42 22.2845 41.1067 21.4329 40.6518C21.1523 40.5018 20.9986 40.1988 21.0051 39.8807C21.1639 32.0485 25.0014 32.0201 28 32.0201Z"/>
+</defs>
 </svg>
-

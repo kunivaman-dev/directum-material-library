@@ -1,7 +1,7 @@
 <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect x="5" y="8" width="46" height="42" rx="4" fill="white" stroke="#1C2150" stroke-width="2"/>
-<rect x="11" y="4" width="5" height="7" rx="2" fill="#FFD299" stroke="#1C2150" stroke-width="2"/>
-<rect x="40" y="4" width="5" height="7" rx="2" fill="#FFD299" stroke="#1C2150" stroke-width="2"/>
+<rect x="5" y="8" width="46" height="42" rx="4" fill="white" stroke-width="2" stroke="#1C2150"/>
+<rect x="11" y="4" width="5" height="7" rx="2" fill="#FFD299" stroke-width="2" stroke="#1C2150"/>
+<rect x="40" y="4" width="5" height="7" rx="2" fill="#FFD299" stroke-width="2" stroke="#1C2150"/>
 <path d="M22.5 23C23.3284 23 24 22.3284 24 21.5C24 20.6716 23.3284 20 22.5 20C21.6716 20 21 20.6716 21 21.5C21 22.3284 21.6716 23 22.5 23Z" fill="#FF8000"/>
 <path d="M33.5 23C34.3284 23 35 22.3284 35 21.5C35 20.6716 34.3284 20 33.5 20C32.6716 20 32 20.6716 32 21.5C32 22.3284 32.6716 23 33.5 23Z" fill="#FF8000"/>
 <path d="M44.5 23C45.3284 23 46 22.3284 46 21.5C46 20.6716 45.3284 20 44.5 20C43.6716 20 43 20.6716 43 21.5C43 22.3284 43.6716 23 44.5 23Z" fill="#FF8000"/>
@@ -16,6 +16,5 @@
 <path d="M33.5 38C34.3284 38 35 37.3284 35 36.5C35 35.6716 34.3284 35 33.5 35C32.6716 35 32 35.6716 32 36.5C32 37.3284 32.6716 38 33.5 38Z" fill="#FF8000"/>
 <path d="M44.5 38C45.3284 38 46 37.3284 46 36.5C46 35.6716 45.3284 35 44.5 35C43.6716 35 43 35.6716 43 36.5C43 37.3284 43.6716 38 44.5 38Z" fill="#FF8000"/>
 <rect x="6" y="14" width="44" height="2" fill="#FFD299"/>
-<path d="M5.5 16.5H51" stroke="#1C2150" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.5 16.5H51" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
 </svg>
-

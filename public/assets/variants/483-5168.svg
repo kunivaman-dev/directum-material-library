@@ -1,10 +1,22 @@
-<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <rect x="4" y="31" width="18" height="18" rx="1" fill="#FFD299"/>
-<rect x="35" y="32" width="16" height="16" rx="1" fill="white" stroke="#1C2150" stroke-width="2"/>
-<path d="M19 16H14C13.4477 16 13 16.4477 13 17V29" stroke="#1C2150" stroke-width="2"/>
-<path d="M14.001 28L13 29.334L11.999 28H14.001Z" stroke="#1C2150" stroke-width="2"/>
-<path d="M44.001 28L43 29.334L41.999 28H44.001Z" stroke="#1C2150" stroke-width="2"/>
-<path d="M37 16H42C42.5523 16 43 16.4477 43 17V29" stroke="#1C2150" stroke-width="2"/>
-<path d="M37.5859 16L28 25.5859L18.4141 16L28 6.41406L37.5859 16Z" fill="#FF8000" stroke="#FF8000" stroke-width="2"/>
+<rect x="35" y="32" width="16" height="16" rx="1" fill="white" stroke-width="2" stroke="#1C2150"/>
+<path d="M19 16H14C13.4477 16 13 16.4477 13 17V29" stroke-width="2" stroke="#1C2150"/>
+<mask id="stroke0_483_5168" fill="white">
+<path d="M13 31L10 27H16L13 31Z"/>
+</mask>
+<path d="M10 27L13 31L16 27H10Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke0_483_5168)"/>
+<mask id="stroke1_483_5168" fill="white">
+<path d="M43 31L40 27H46L43 31Z"/>
+</mask>
+<path d="M40 27L43 31L46 27H40Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke1_483_5168)"/>
+<path d="M37 16H42C42.5523 16 43 16.4477 43 17V29" stroke-width="2" stroke="#1C2150"/>
+<use xlink:href="#stroke2_483_5168" fill="#FF8000"/>
+<mask id="stroke3_483_5168" fill="white">
+<use xlink:href="#stroke2_483_5168"/>
+</mask>
+<path d="M17.7071 16.7071L27.2929 26.2929C27.6834 26.6834 28.3166 26.6834 28.7071 26.2929L38.2929 16.7071C38.6834 16.3166 38.6834 15.6834 38.2929 15.2929L28.7071 5.70711C28.3166 5.31658 27.6834 5.31658 27.2929 5.70711L17.7071 15.2929C17.3166 15.6834 17.3166 16.3166 17.7071 16.7071Z" stroke-width="4" stroke="#FF8000" mask="url(#stroke3_483_5168)"/>
+<defs>
+<path id="stroke2_483_5168" d="M27.2929 5.70711C27.6834 5.31658 28.3166 5.31658 28.7071 5.70711L38.2929 15.2929C38.6834 15.6834 38.6834 16.3166 38.2929 16.7071L28.7071 26.2929C28.3166 26.6834 27.6834 26.6834 27.2929 26.2929L17.7071 16.7071C17.3166 16.3166 17.3166 15.6834 17.7071 15.2929L27.2929 5.70711Z"/>
+</defs>
 </svg>
-

@@ -1,9 +1,11 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M4 2.5H20C21.933 2.5 23.5 4.067 23.5 6V18C23.5 19.933 21.933 21.5 20 21.5H4C2.067 21.5 0.5 19.933 0.5 18V6C0.5 4.067 2.067 2.5 4 2.5Z" stroke="black"/>
+<mask id="stroke0_7869_11160" fill="white">
+<path d="M24 18C24 20.2091 22.2091 22 20 22H4C1.79086 22 0 20.2091 0 18V6C0 3.79086 1.79086 2 4 2H20C22.2091 2 24 3.79086 24 6V18Z"/>
+</mask>
+<path d="M20 2H4C1.79086 2 0 3.79086 0 6V18C0 20.2091 1.79086 22 4 22H20C22.2091 22 24 20.2091 24 18V6C24 3.79086 22.2091 2 20 2Z" stroke-width="2" stroke="black" mask="url(#stroke0_7869_11160)"/>
 <path d="M18.5005 19C19.8812 19 21.0005 17.8807 21.0005 16.5C21.0005 15.1193 19.8812 14 18.5005 14C17.1198 14 16.0005 15.1193 16.0005 16.5C16.0005 17.8807 17.1198 19 18.5005 19Z" fill="black"/>
-<path d="M14.4995 5.50002H9.49951" stroke="black" stroke-miterlimit="10" stroke-linecap="round"/>
-<path d="M20.4995 8.50002H3.49951" stroke="black" stroke-miterlimit="10" stroke-linecap="round"/>
-<path d="M20.4995 11.5H3.49951" stroke="black" stroke-miterlimit="10" stroke-linecap="round"/>
-<path d="M9.49951 16.5H3.49951" stroke="black" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M14.4995 5.50002H9.49951" stroke-miterlimit="10" stroke-linecap="round" stroke="black"/>
+<path d="M20.4995 8.50002H3.49951" stroke-miterlimit="10" stroke-linecap="round" stroke="black"/>
+<path d="M20.4995 11.5H3.49951" stroke-miterlimit="10" stroke-linecap="round" stroke="black"/>
+<path d="M9.49951 16.5H3.49951" stroke-miterlimit="10" stroke-linecap="round" stroke="black"/>
 </svg>
-

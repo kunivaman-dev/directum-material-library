@@ -1,0 +1,19 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5463_13359)">
+<path d="M36.2705 18.222C36.4845 20.8717 36.2705 20.835 36.2705 20.835C36.2705 20.835 37.105 17.5787 38.1106 18.0459C39.1162 18.513 39.2018 19.6287 38.7026 22.1041C38.2033 24.5795 36.9338 25.0049 36.9338 25.0049C36.9338 25.0049 35.0394 34 28 34C19.9621 34 19.0836 25.0049 19.0836 25.0049C19.0836 25.0049 17.8212 24.5795 17.3148 22.1041C16.8084 19.6287 16.73 18.0459 18.4916 18.0459C19.6185 18.0459 20.0179 20.835 20.0179 20.835C20.0179 20.835 19.8414 20.8926 20.4334 18.222" fill="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M23 32.5L22 36.4888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M33 32.5L33.9813 36.5847" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M28.916 54.3911V41.2437" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M34 36C38.9542 37.0562 43.4457 37.725 48 41.5457C50.7529 44.2627 51.0804 49.7918 51.0948 53.0017C51.0997 54.1062 50.1841 55 49.0795 55H7.00007C5.8955 55 4.99632 54.1046 4.99441 53C4.98684 48.6283 5.12231 44.2675 7.5964 41.5457C11.1241 37.6648 17.1932 37.2138 22 36" fill="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M34 36C34 36 32 40 28 40C24 40 22 36 22 36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M15 18H41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF8000"/>
+<path d="M24.1475 5C19.0646 6.40769 16 11.1375 16 16.7824C16 17.1906 16 17.5988 16.0599 18H39.9399C39.9824 17.5954 40.0024 17.1889 39.9998 16.7824C39.9998 11.1938 37.0422 6.47808 32.0341 5" fill="#FFD299" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF8000"/>
+<path d="M25 10V3.48631C24.9992 3.2919 25.0392 3.09926 25.1177 2.91935C25.1962 2.73944 25.3116 2.57581 25.4575 2.43779C25.6034 2.29977 25.7768 2.19008 25.9679 2.11497C26.1589 2.03985 26.3639 2.00078 26.571 2H29.429C29.8468 2.00312 30.2464 2.16113 30.5406 2.43953C30.8349 2.71792 31 3.09416 31 3.48631V10" fill="#FFD299" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF8000"/>
+<path d="M33.5 14.5H22.5" stroke-linecap="round" stroke-linejoin="round" stroke="#FF8000"/>
+</g>
+<defs>
+<clipPath id="clip0_5463_13359">
+<rect width="56" height="56" fill="white"/>
+</clipPath>
+</defs>
+</svg>

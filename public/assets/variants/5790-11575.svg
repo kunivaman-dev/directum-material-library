@@ -1,15 +1,15 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M12 9H6V13" stroke="#1C2150" stroke-width="0.5"/>
-<path d="M12 9H18V13" stroke="#1C2150" stroke-width="0.5"/>
-<mask id="path-3-inside-1_5790_11575" fill="white">
-<rect x="15" y="11" width="6" height="3" rx="0.428571"/>
+<path d="M12 9H6V13" stroke-width="0.5" stroke="#1C2150"/>
+<path d="M12 9H18V13" stroke-width="0.5" stroke="#1C2150"/>
+<rect x="15" y="11" width="6" height="3" rx="0.428571" fill="#FF8000"/>
+<mask id="stroke0_5790_11575" fill="white">
+<path d="M15 11.4286C15 11.1919 15.1919 11 15.4286 11H20.5714C20.8081 11 21 11.1919 21 11.4286V13.5714C21 13.8081 20.8081 14 20.5714 14H15.4286C15.1919 14 15 13.8081 15 13.5714V11.4286Z"/>
 </mask>
-<rect x="15" y="11" width="6" height="3" rx="0.428571" fill="#FF8000" stroke="#FF8000" stroke-width="1.71429" mask="url(#path-3-inside-1_5790_11575)"/>
+<rect x="15" y="11" width="6" height="3" rx="0.428571" stroke-width="1.71429" stroke="#FF8000" mask="url(#stroke0_5790_11575)"/>
 <rect x="3" y="11" width="6" height="3" rx="0.428571" fill="#FF8000"/>
-<path d="M12 7V9.01514" stroke="#1C2150" stroke-width="0.5"/>
-<path d="M12 16L12 20" stroke="#1C2150" stroke-width="0.5"/>
-<path d="M17 14V16H7V14" stroke="#1C2150" stroke-width="0.5"/>
+<path d="M12 7V9.01514" stroke-width="0.5" stroke="#1C2150"/>
+<path d="M12 16L12 20" stroke-width="0.5" stroke="#1C2150"/>
+<path d="M17 14V16H7V14" stroke-width="0.5" stroke="#1C2150"/>
 <circle cx="12" cy="6" r="2" fill="#FF8000"/>
 <rect x="9" y="18" width="6" height="3" rx="0.428571" fill="#FFD299"/>
 </svg>
-

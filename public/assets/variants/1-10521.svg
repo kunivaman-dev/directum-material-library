@@ -1,21 +1,26 @@
-<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M55 46L55 17.9053L45.3955 8L3 8C1.89543 8 1 8.89543 1 10L1 46C1 47.1046 1.89543 48 3 48L53 48L53.2041 47.9893C54.2128 47.887 55 47.0357 55 46Z" fill="white" stroke="#1C2150" stroke-width="2"/>
-<path d="M54 18L45 18L45 9" fill="#FFD299"/>
-<path d="M54 18L45 18L45 9" stroke="#1C2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M8 15H26" stroke="#1C2150" stroke-width="2" stroke-linecap="round"/>
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_1_10521" fill="white"/>
+<mask id="stroke1_1_10521" fill="white">
+<use xlink:href="#stroke0_1_10521"/>
+</mask>
+<path d="M56 17.5L56 46C56 47.6569 54.6569 49 53 49L3 49C1.34314 49 -1.61022e-06 47.6569 -1.5378e-06 46L3.58141e-08 10C1.08237e-07 8.34314 1.34314 7 3 7L45.8182 7L56 17.5Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke1_1_10521)"/>
+<path d="M54 18L45 18L45 9" fill="#FFD299" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M8 15H26" stroke-width="2" stroke-linecap="round" stroke="#1C2150"/>
 <path d="M45 32C48.3 32 51 34.7 51 38C51 41.3 48.3 44 45 44C41.7 44 39 41.3 39 38C39 34.7 41.7 32 45 32Z" fill="#FFD299"/>
 <path d="M45 34C47.2 34 49 35.8 49 38C49 40.2 47.2 42 45 42C42.8 42 41 40.2 41 38C41 35.8 42.8 34 45 34Z" fill="#FF8000"/>
-<mask id="path-7-inside-1_1_10521" fill="white">
-<rect x="7" y="20" width="35" height="8" rx="1"/>
+<mask id="stroke2_1_10521" fill="white">
+<path d="M7 21C7 20.4477 7.44772 20 8 20H41C41.5523 20 42 20.4477 42 21V27C42 27.5523 41.5523 28 41 28H8C7.44772 28 7 27.5523 7 27V21Z"/>
 </mask>
-<rect x="7" y="20" width="35" height="8" rx="1" stroke="#1C2150" stroke-width="4" mask="url(#path-7-inside-1_1_10521)"/>
-<mask id="path-8-inside-2_1_10521" fill="white">
-<rect x="7" y="26" width="23" height="8" rx="1"/>
+<rect x="7" y="20" width="35" height="8" rx="1" stroke-width="4" stroke="#1C2150" mask="url(#stroke2_1_10521)"/>
+<mask id="stroke3_1_10521" fill="white">
+<path d="M7 27C7 26.4477 7.44772 26 8 26H29C29.5523 26 30 26.4477 30 27V33C30 33.5523 29.5523 34 29 34H8C7.44772 34 7 33.5523 7 33V27Z"/>
 </mask>
-<rect x="7" y="26" width="23" height="8" rx="1" stroke="#1C2150" stroke-width="4" mask="url(#path-8-inside-2_1_10521)"/>
-<mask id="path-9-inside-3_1_10521" fill="white">
-<rect x="28" y="20" width="14" height="8" rx="1"/>
+<rect x="7" y="26" width="23" height="8" rx="1" stroke-width="4" stroke="#1C2150" mask="url(#stroke3_1_10521)"/>
+<mask id="stroke4_1_10521" fill="white">
+<path d="M28 21C28 20.4477 28.4477 20 29 20H41C41.5523 20 42 20.4477 42 21V27C42 27.5523 41.5523 28 41 28H29C28.4477 28 28 27.5523 28 27V21Z"/>
 </mask>
-<rect x="28" y="20" width="14" height="8" rx="1" stroke="#1C2150" stroke-width="4" mask="url(#path-9-inside-3_1_10521)"/>
+<rect x="28" y="20" width="14" height="8" rx="1" stroke-width="4" stroke="#1C2150" mask="url(#stroke4_1_10521)"/>
+<defs>
+<path id="stroke0_1_10521" d="M53 49C54.6569 49 56 47.6569 56 46L56 17.5L45.8182 7L3 7C1.34314 7 1.77717e-06 8.34314 1.70474e-06 10L1.31134e-07 46C5.87108e-08 47.6569 1.34314 49 3 49L53 49Z"/>
+</defs>
 </svg>
-

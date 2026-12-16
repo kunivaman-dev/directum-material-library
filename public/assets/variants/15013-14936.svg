@@ -1,13 +1,22 @@
-<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <path d="M37 11V1L46 10V11H37Z" fill="black"/>
-<path d="M7 9H22.458C22.7273 9.00009 22.9848 9.1091 23.1729 9.30176L28.5625 14.8232L28.5645 14.8252L32.9521 19.2998C33.5724 19.9325 33.1242 20.9997 32.2383 21H5C4.44772 21 4 20.5523 4 20V12C4 10.3431 5.34315 9 7 9Z" fill="white" stroke="#1C2150" stroke-width="2"/>
-<rect x="4" y="15" width="48" height="36" rx="4" fill="white" stroke="#1C2150" stroke-width="2"/>
-<path d="M12 1H37.1045L46 9.32227V15H11V2C11 1.44772 11.4477 1 12 1Z" fill="white" stroke="#1C2150" stroke-width="2"/>
-<path d="M16 4.5H27" stroke="#1C2150" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 8.5H27" stroke="#1C2150" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M37 2V11H46.293" fill="#FFD299"/>
-<path d="M37 2V11H46.293" stroke="#1C2150" stroke-width="2" stroke-linejoin="round"/>
+<use xlink:href="#stroke0_15013_14936" fill="white"/>
+<mask id="stroke1_15013_14936" fill="white">
+<use xlink:href="#stroke0_15013_14936"/>
+</mask>
+<path d="M29.2784 14.125L23.889 8.60306C23.5126 8.21744 22.9965 8 22.4577 8H7C4.79086 8 3 9.79086 3 12V20C3 21.1046 3.89543 22 5 22H32.2379C34.0103 22 34.9068 19.8653 33.666 18.5998L29.2784 14.125Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke1_15013_14936)"/>
+<rect x="4" y="15" width="48" height="36" rx="4" fill="white" stroke-width="2" stroke="#1C2150"/>
+<path d="M47 8.88889V16H10V2C10 0.895431 10.8954 0 12 0H37.5L47 8.88889Z" fill="white"/>
+<mask id="stroke2_15013_14936" fill="white">
+<path d="M47 8.88889V16H10V2C10 0.895431 10.8954 0 12 0H37.5L47 8.88889Z"/>
+</mask>
+<path d="M47 16V8.88889L37.5 0H12C10.8954 0 10 0.895431 10 2V16H47Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke2_15013_14936)"/>
+<path d="M16 4.5H27" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M16 8.5H27" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M37 2V11H46.293" fill="#FFD299" stroke-width="2" stroke-linejoin="round" stroke="#1C2150"/>
 <circle cx="28" cy="33" r="11" fill="#FFD299"/>
-<path d="M24.0003 32.5L27.25 35.7498L33.75 29.2498" stroke="#FF8000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.0003 32.5L27.25 35.7498L33.75 29.2498" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF8000"/>
+<defs>
+<path id="stroke0_15013_14936" d="M23.889 8.60306L29.2784 14.125L33.666 18.5998C34.9068 19.8653 34.0103 22 32.2379 22H5C3.89543 22 3 21.1046 3 20V12C3 9.79086 4.79086 8 7 8H22.4577C22.9965 8 23.5126 8.21744 23.889 8.60306Z"/>
+</defs>
 </svg>
-

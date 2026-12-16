@@ -1,17 +1,25 @@
 <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M15 6H11C10.4477 6 10 6.44772 10 7V51C10 51.5523 10.4477 52 11 52H45C45.5523 52 46 51.5523 46 51V7C46 6.44771 45.5523 6 45 6H40V4H45C46.6569 4 48 5.34315 48 7V51L47.9961 51.1543C47.9184 52.6883 46.6883 53.9184 45.1543 53.9961L45 54H11L10.8457 53.9961C9.31166 53.9184 8.08163 52.6883 8.00391 51.1543L8 51V7C8 5.34315 9.34315 4 11 4H15V6ZM36 6H19V4H36V6Z" fill="black"/>
+<path d="M15 6H11C10.4477 6 10 6.44772 10 7V51C10 51.5523 10.4477 52 11 52H45C45.5523 52 46 51.5523 46 51V7C46 6.44771 45.5523 6 45 6H40V4H45C46.6569 4 48 5.34315 48 7V51C48 52.6569 46.6569 54 45 54H11L10.8457 53.9961C9.26055 53.9158 8 52.6051 8 51V7C8 5.34315 9.34315 4 11 4H15V6ZM36 6H19V4H36V6Z" fill="black"/>
 <rect x="15.5" y="0.5" width="3" height="9" rx="1.5" stroke="black"/>
 <rect x="36.5" y="0.5" width="3" height="9" rx="1.5" stroke="black"/>
-<mask id="path-4-inside-1_9933_10791" fill="white">
-<rect x="13" y="34" width="12" height="12" rx="1"/>
+<mask id="stroke0_9933_10791" fill="white">
+<path d="M13 35C13 34.4477 13.4477 34 14 34H24C24.5523 34 25 34.4477 25 35V45C25 45.5523 24.5523 46 24 46H14C13.4477 46 13 45.5523 13 45V35Z"/>
 </mask>
-<rect x="13" y="34" width="12" height="12" rx="1" stroke="black" stroke-width="4" mask="url(#path-4-inside-1_9933_10791)"/>
-<rect x="32" y="35" width="10" height="10" rx="1" fill="white" stroke="black" stroke-width="2"/>
-<path d="M22 25H20C19.4477 25 19 25.4477 19 26V33" stroke="black" stroke-width="2"/>
-<path d="M19.5859 32L19 32.5859L18.4141 32H19.5859Z" stroke="black" stroke-width="2"/>
-<path d="M38.5859 32L38 32.5859L37.4141 32H38.5859Z" stroke="black" stroke-width="2"/>
-<path d="M34 25H37C37.5523 25 38 25.4477 38 26V33" stroke="black" stroke-width="2"/>
-<path d="M33.5859 25L28 30.5859L22.4141 25L28 19.4141L33.5859 25Z" stroke="black" stroke-width="2"/>
-<line x1="46" y1="13" x2="10" y2="13" stroke="black" stroke-width="2" stroke-miterlimit="10" stroke-linejoin="round"/>
+<rect x="13" y="34" width="12" height="12" rx="1" stroke-width="4" stroke="black" mask="url(#stroke0_9933_10791)"/>
+<rect x="32" y="35" width="10" height="10" rx="1" fill="white" stroke-width="2" stroke="black"/>
+<path d="M22 25H20C19.4477 25 19 25.4477 19 26V33" stroke-width="2" stroke="black"/>
+<mask id="stroke1_9933_10791" fill="white">
+<path d="M19 34L16 31H22L19 34Z"/>
+</mask>
+<path d="M16 31L19 34L22 31H16Z" stroke-width="4" stroke="black" mask="url(#stroke1_9933_10791)"/>
+<mask id="stroke2_9933_10791" fill="white">
+<path d="M38 34L35 31H41L38 34Z"/>
+</mask>
+<path d="M35 31L38 34L41 31H35Z" stroke-width="4" stroke="black" mask="url(#stroke2_9933_10791)"/>
+<path d="M34 25H37C37.5523 25 38 25.4477 38 26V33" stroke-width="2" stroke="black"/>
+<mask id="stroke3_9933_10791" fill="white">
+<path d="M27.2929 18.7071C27.6834 18.3166 28.3166 18.3166 28.7071 18.7071L34.2929 24.2929C34.6834 24.6834 34.6834 25.3166 34.2929 25.7071L28.7071 31.2929C28.3166 31.6834 27.6834 31.6834 27.2929 31.2929L21.7071 25.7071C21.3166 25.3166 21.3166 24.6834 21.7071 24.2929L27.2929 18.7071Z"/>
+</mask>
+<path d="M21.7071 25.7071L27.2929 31.2929C27.6834 31.6834 28.3166 31.6834 28.7071 31.2929L34.2929 25.7071C34.6834 25.3166 34.6834 24.6834 34.2929 24.2929L28.7071 18.7071C28.3166 18.3166 27.6834 18.3166 27.2929 18.7071L21.7071 24.2929C21.3166 24.6834 21.3166 25.3166 21.7071 25.7071Z" stroke-width="4" stroke="black" mask="url(#stroke3_9933_10791)"/>
+<line x1="46" y1="13" x2="10" y2="13" stroke-width="2" stroke-miterlimit="10" stroke-linejoin="round" stroke="black"/>
 </svg>
-

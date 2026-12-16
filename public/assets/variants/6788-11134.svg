@@ -1,10 +1,18 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect x="0.5" y="2.5" width="23" height="19" rx="3.5" stroke="black"/>
-<path d="M5 8.5H10C10.2761 8.5 10.5 8.72386 10.5 9V11C10.5 11.2761 10.2761 11.5 10 11.5H5C4.72386 11.5 4.5 11.2761 4.5 11V9C4.5 8.72386 4.72386 8.5 5 8.5Z" stroke="black"/>
+<mask id="stroke0_6788_11134" fill="white">
+<path d="M11 9C11 8.44772 10.5523 8 10 8H5C4.44772 8 4 8.44772 4 9V11C4 11.5523 4.44772 12 5 12H10C10.5523 12 11 11.5523 11 11V9Z"/>
+</mask>
+<path d="M10 12H5C4.44772 12 4 11.5523 4 11V9C4 8.44772 4.44772 8 5 8H10C10.5523 8 11 8.44772 11 9V11C11 11.5523 10.5523 12 10 12Z" stroke-width="2" stroke="black" mask="url(#stroke0_6788_11134)"/>
 <path d="M20 9C20 8.44772 19.5523 8 19 8H14C13.4477 8 13 8.44772 13 9V10C13 10.5523 13.4477 11 14 11H19C19.5523 11 20 10.5523 20 10V9Z" fill="black"/>
-<path d="M5 13.5H10C10.2761 13.5 10.5 13.7239 10.5 14V16C10.5 16.2761 10.2761 16.5 10 16.5H5C4.72386 16.5 4.5 16.2761 4.5 16V14C4.5 13.7239 4.72386 13.5 5 13.5Z" stroke="black"/>
-<path d="M14 12.5H19C19.2761 12.5 19.5 12.7239 19.5 13V18C19.5 18.2761 19.2761 18.5 19 18.5H14C13.7239 18.5 13.5 18.2761 13.5 18V13C13.5 12.7239 13.7239 12.5 14 12.5Z" stroke="black"/>
-<path d="M4.5 5.5H9.5" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M13.5 5.5H18.5" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<mask id="stroke1_6788_11134" fill="white">
+<path d="M11 14C11 13.4477 10.5523 13 10 13H5C4.44772 13 4 13.4477 4 14V16C4 16.5523 4.44772 17 5 17H10C10.5523 17 11 16.5523 11 16V14Z"/>
+</mask>
+<path d="M10 17H5C4.44772 17 4 16.5523 4 16V14C4 13.4477 4.44772 13 5 13H10C10.5523 13 11 13.4477 11 14V16C11 16.5523 10.5523 17 10 17Z" stroke-width="2" stroke="black" mask="url(#stroke1_6788_11134)"/>
+<mask id="stroke2_6788_11134" fill="white">
+<path d="M20 13C20 12.4477 19.5523 12 19 12H14C13.4477 12 13 12.4477 13 13V18C13 18.5523 13.4477 19 14 19H19C19.5523 19 20 18.5523 20 18V13Z"/>
+</mask>
+<path d="M19 19H14C13.4477 19 13 18.5523 13 18V13C13 12.4477 13.4477 12 14 12H19C19.5523 12 20 12.4477 20 13V18C20 18.5523 19.5523 19 19 19Z" stroke-width="2" stroke="black" mask="url(#stroke2_6788_11134)"/>
+<path d="M4.5 5.5H9.5" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M13.5 5.5H18.5" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 </svg>
-

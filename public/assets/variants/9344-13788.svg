@@ -1,7 +1,17 @@
-<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M23 27.0518C25.1485 27.0518 27.2437 26.9184 29.3516 27.0781C31.4218 27.235 33.3382 27.6718 34.9922 28.7383C38.2426 30.8342 40.9142 35.6738 40.9971 47.2627C39.458 48.1506 33.6927 51 23 51C12.3056 51 6.53992 48.1501 5.00195 47.2627C5.09304 36.8411 7.74377 31.936 11.0596 29.5469C14.4524 27.1023 18.8161 27.0518 23 27.0518Z" fill="white" stroke="#1C2150" stroke-width="2"/>
-<path d="M23 4C30.1126 4 36 9.85399 36 17C36 24.146 30.1126 30 23 30C15.8874 30 10 24.146 10 17C10 9.85399 15.8874 4 23 4Z" fill="white" stroke="#1C2150" stroke-width="2"/>
-<circle cx="40" cy="39" r="8" fill="white" stroke="#FF8000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="46.1213" y1="45.5" x2="51.5" y2="50.8787" stroke="#FF8000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_9344_13788" fill="white"/>
+<mask id="stroke1_9344_13788" fill="white">
+<use xlink:href="#stroke0_9344_13788"/>
+</mask>
+<path d="M41.9982 47.2866C41.8404 23.8962 31.2504 26.0522 23 26.0522C14.7559 26.0522 4.17569 26.1281 4.00216 47.2882C3.99949 47.6136 4.15921 47.9296 4.44003 48.0939C6.03098 49.0244 11.98 52 23 52C34.02 52 39.969 49.0244 41.56 48.0939C41.8408 47.9296 42.0004 47.6119 41.9982 47.2866Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke1_9344_13788)"/>
+<path d="M23 31C15.3368 31 9 24.7 9 17C9 9.3 15.3368 3 23 3C30.6632 3 37 9.3 37 17C37 24.7 30.6632 31 23 31Z" fill="white"/>
+<mask id="stroke2_9344_13788" fill="white">
+<path d="M23 31C15.3368 31 9 24.7 9 17C9 9.3 15.3368 3 23 3C30.6632 3 37 9.3 37 17C37 24.7 30.6632 31 23 31Z"/>
+</mask>
+<path d="M23 31C15.3368 31 9 24.7 9 17C9 9.3 15.3368 3 23 3C30.6632 3 37 9.3 37 17C37 24.7 30.6632 31 23 31Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke2_9344_13788)"/>
+<circle cx="40" cy="39" r="8" fill="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF8000"/>
+<line x1="46.1213" y1="45.5" x2="51.5" y2="50.8787" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#FF8000"/>
+<defs>
+<path id="stroke0_9344_13788" d="M23 26.0522C31.2504 26.0522 41.8404 23.8962 41.9982 47.2866C42.0004 47.6119 41.8408 47.9296 41.56 48.0939C39.969 49.0244 34.02 52 23 52C11.98 52 6.03098 49.0244 4.44003 48.0939C4.15921 47.9296 3.99949 47.6136 4.00216 47.2882C4.17569 26.1281 14.7559 26.0522 23 26.0522Z"/>
+</defs>
 </svg>
-

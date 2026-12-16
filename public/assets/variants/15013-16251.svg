@@ -1,10 +1,12 @@
 <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M33 37H53V1H23V17.5" stroke="#FF8000" stroke-width="2" stroke-dasharray="4 2"/>
-<path d="M7 15H27.0859L34 21.9141V52C34 53.1046 33.1046 54 32 54H7C5.89543 54 5 53.1046 5 52V17C5 15.8954 5.89543 15 7 15Z" fill="white" stroke="#1C2150" stroke-width="2"/>
-<path d="M34 23L26 23L26 15" fill="#FFD299"/>
-<path d="M34 23L26 23L26 15" stroke="#1C2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10.5 39.5H28.5" stroke="#1C2150" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10.5 33.5H28.5" stroke="#1C2150" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10.5 45.5H28.5" stroke="#1C2150" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33 37H35.2222M23 17.5V15.6667M23 13.8333V10.1667M23 8.33333V4.66667M23 2.83333V1H25M27 1H31M33 1H37M39 1H43M45 1H49M51 1H53V3M53 5V9M53 11V15M53 17V21M53 23V27M53 29V33M53 35V37H50.7778M48.5556 37H44.1111M41.8889 37H37.4444" stroke-width="2" stroke="#FF8000"/>
+<path d="M7 55H32C33.6569 55 35 53.6569 35 52V21.5L27.5 14H7C5.34315 14 4 15.3431 4 17V52C4 53.6569 5.34315 55 7 55Z" fill="white"/>
+<mask id="stroke0_15013_16251" fill="white">
+<path d="M7 55H32C33.6569 55 35 53.6569 35 52V21.5L27.5 14H7C5.34315 14 4 15.3431 4 17V52C4 53.6569 5.34315 55 7 55Z"/>
+</mask>
+<path d="M32 55H7C5.34315 55 4 53.6569 4 52V17C4 15.3431 5.34315 14 7 14H27.5L35 21.5V52C35 53.6569 33.6569 55 32 55Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke0_15013_16251)"/>
+<path d="M34 23L26 23L26 15" fill="#FFD299" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M10.5 39.5H28.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M10.5 33.5H28.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M10.5 45.5H28.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
 </svg>
-

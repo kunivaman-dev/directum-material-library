@@ -1,24 +1,26 @@
 <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-<mask id="path-1-inside-1_5693_12565" fill="white">
-<rect x="36" y="22" width="14" height="7" rx="1"/>
+<mask id="stroke0_5693_12565" fill="white">
+<path d="M36 23C36 22.4477 36.4477 22 37 22H49C49.5523 22 50 22.4477 50 23V28C50 28.5523 49.5523 29 49 29H37C36.4477 29 36 28.5523 36 28V23Z"/>
 </mask>
-<rect x="36" y="22" width="14" height="7" rx="1" stroke="black" stroke-width="4" mask="url(#path-1-inside-1_5693_12565)"/>
-<mask id="path-2-inside-2_5693_12565" fill="white">
-<rect x="20" y="34" width="16" height="8" rx="1"/>
+<rect x="36" y="22" width="14" height="7" rx="1" stroke-width="4" stroke="black" mask="url(#stroke0_5693_12565)"/>
+<mask id="stroke1_5693_12565" fill="white">
+<path d="M20 35C20 34.4477 20.4477 34 21 34H35C35.5523 34 36 34.4477 36 35V41C36 41.5523 35.5523 42 35 42H21C20.4477 42 20 41.5523 20 41V35Z"/>
 </mask>
-<rect x="20" y="34" width="16" height="8" rx="1" stroke="black" stroke-width="4" mask="url(#path-2-inside-2_5693_12565)"/>
-<mask id="path-3-inside-3_5693_12565" fill="white">
-<rect x="6" y="22" width="14" height="7" rx="1"/>
+<rect x="20" y="34" width="16" height="8" rx="1" stroke-width="4" stroke="black" mask="url(#stroke1_5693_12565)"/>
+<mask id="stroke2_5693_12565" fill="white">
+<path d="M6 23C6 22.4477 6.44772 22 7 22H19C19.5523 22 20 22.4477 20 23V28C20 28.5523 19.5523 29 19 29H7C6.44772 29 6 28.5523 6 28V23Z"/>
 </mask>
-<rect x="6" y="22" width="14" height="7" rx="1" stroke="black" stroke-width="4" mask="url(#path-3-inside-3_5693_12565)"/>
-<path d="M35.7637 17L28 20.8818L20.2363 17L28 13.1182L35.7637 17Z" stroke="black" stroke-width="2"/>
+<rect x="6" y="22" width="14" height="7" rx="1" stroke-width="4" stroke="black" mask="url(#stroke2_5693_12565)"/>
+<mask id="stroke3_5693_12565" fill="white">
+<path d="M28 12L38 17L28 22L18 17L28 12Z"/>
+</mask>
+<path d="M28 12L38 17L28 22L18 17L28 12Z" stroke-width="4" stroke="black" mask="url(#stroke3_5693_12565)"/>
 <path d="M28 9.5V14" stroke="black"/>
 <path d="M28 32V34.7291" stroke="black"/>
 <path d="M28 41.5V46.2353" stroke="black"/>
 <path d="M34.5 17H43V22" stroke="black"/>
 <path d="M21 17H13V22" stroke="black"/>
 <path d="M43 29V32L13 32V29" stroke="black"/>
-<circle cx="28" cy="6" r="4" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="28" cy="50" r="4" stroke="black" stroke-width="2"/>
+<circle cx="28" cy="6" r="4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<circle cx="28" cy="50" r="4" stroke-width="2" stroke="black"/>
 </svg>
-

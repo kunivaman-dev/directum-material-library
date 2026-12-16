@@ -1,0 +1,18 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 5H40C41.1 5 42 5.9 42 7V28C42 29.1 41.1 30 40 30H6C4.9 30 4 29.1 4 28V7C4 5.9 4.9 5 6 5Z" fill="#FFD299"/>
+<mask id="stroke0_483_5888" fill="white">
+<path d="M6 5H40C41.1 5 42 5.9 42 7V28C42 29.1 41.1 30 40 30H6C4.9 30 4 29.1 4 28V7C4 5.9 4.9 5 6 5Z"/>
+</mask>
+<path d="M6 5H40C41.1 5 42 5.9 42 7V28C42 29.1 41.1 30 40 30H6C4.9 30 4 29.1 4 28V7C4 5.9 4.9 5 6 5Z" stroke-width="4" stroke="#1C2150" mask="url(#stroke0_483_5888)"/>
+<path d="M19.5 18.5L6 28" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M40 28.5L26.5 18.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150"/>
+<path d="M24.5 48H26V54L31.5 48H46.5C49.6 48 52 45.4 52 42.3V28.6C52 25.5 49.5 23 46.4 23H24.6C21.5 23 19 25.5 19 28.6V42.4C19 45.4 21.4 48 24.5 48Z" fill="white"/>
+<mask id="stroke1_483_5888" fill="white">
+<path d="M24.5 48H26V54L31.5 48H46.5C49.6 48 52 45.4 52 42.3V28.6C52 25.5 49.5 23 46.4 23H24.6C21.5 23 19 25.5 19 28.6V42.4C19 45.4 21.4 48 24.5 48Z"/>
+</mask>
+<path d="M24.5 48H26V54L31.5 48H46.5C49.6 48 52 45.4 52 42.3V28.6C52 25.5 49.5 23 46.4 23H24.6C21.5 23 19 25.5 19 28.6V42.4C19 45.4 21.4 48 24.5 48Z" stroke-width="4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#1C2150" mask="url(#stroke1_483_5888)"/>
+<path d="M29.5 37C30.3284 37 31 36.3284 31 35.5C31 34.6716 30.3284 34 29.5 34C28.6716 34 28 34.6716 28 35.5C28 36.3284 28.6716 37 29.5 37Z" fill="#FF8000"/>
+<path d="M35.5 37C36.3284 37 37 36.3284 37 35.5C37 34.6716 36.3284 34 35.5 34C34.6716 34 34 34.6716 34 35.5C34 36.3284 34.6716 37 35.5 37Z" fill="#FF8000"/>
+<path d="M41.5 37C42.3284 37 43 36.3284 43 35.5C43 34.6716 42.3284 34 41.5 34C40.6716 34 40 34.6716 40 35.5C40 36.3284 40.6716 37 41.5 37Z" fill="#FF8000"/>
+<path d="M40.5 6.5L23.4 20.3C23.1 20.5 22.8 20.5 22.5 20.3L5.5 6.5" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke="#FF8000"/>
+</svg>
