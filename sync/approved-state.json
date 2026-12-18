@@ -10705,13 +10705,14 @@
       }
     },
     "10222:10302": {
-      "name": "Omni2",
-      "title": "Omni2",
+      "name": "Приложения2",
+      "title": "Приложения2",
       "category": "Системы",
       "keywords": [
         "Мобильное приложение",
         "суперап",
-        "superapp"
+        "superapp",
+        "экосистема"
       ],
       "variants": {
         "8680:13190": {
@@ -11466,5 +11467,5 @@
       }
     }
   },
-  "catalogSha256": "d996edfa137da07894de720edb4378a4d396710d4fe27220fe353bbce940ccec"
+  "catalogSha256": "15aabb79365e6276a6f5127506a3e3de4122ebe32392b0590c697d92f528d20c"
 }
