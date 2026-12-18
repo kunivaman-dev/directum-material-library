@@ -1,6 +1,6 @@
 <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<rect x="2" y="8" width="52" height="40" rx="4" fill="#FFD299" stroke-width="2" stroke="#1C2150"/>
-<rect x="5" y="11" width="46" height="34" rx="2" fill="white"/>
+<rect x="2" y="8" width="52" height="40" rx="8" fill="#FFD299" stroke-width="2" stroke="#1C2150"/>
+<rect x="5" y="11" width="46" height="34" rx="5" fill="white"/>
 <path d="M4 26L4 30C4 30.5523 4.44772 31 5 31C5.55228 31 6 30.5523 6 30L6 26C6 25.4477 5.55228 25 5 25C4.44771 25 4 25.4477 4 26Z" fill="#FF8000"/>
 <use xlink:href="#stroke0_15013_14352" fill="#FFD299"/>
 <mask id="stroke1_15013_14352" fill="white">

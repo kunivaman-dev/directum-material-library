@@ -1,5 +1,8 @@
 <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect x="3" y="6" width="50" height="43" rx="1" stroke-width="2" stroke="black"/>
+<mask id="stroke0_10051_10533" fill="white">
+<path d="M2 11C2 7.68629 4.68629 5 8 5H48C51.3137 5 54 7.68629 54 11V44C54 47.3137 51.3137 50 48 50H8C4.68629 50 2 47.3137 2 44V11Z"/>
+</mask>
+<path d="M8 50H48C51.3137 50 54 47.3137 54 44V11C54 7.68629 51.3137 5 48 5H8C4.68629 5 2 7.68629 2 11V44C2 47.3137 4.68629 50 8 50Z" stroke-width="4" stroke="black" mask="url(#stroke0_10051_10533)"/>
 <rect x="4" y="12" width="48" height="2" fill="black"/>
 <circle cx="28" cy="30" r="10" stroke-width="2" stroke="black"/>
 <path d="M28 37C29.1046 37 30 36.1046 30 35C30 33.8954 29.1046 33 28 33C26.8954 33 26 33.8954 26 35C26 36.1046 26.8954 37 28 37Z" fill="black"/>
