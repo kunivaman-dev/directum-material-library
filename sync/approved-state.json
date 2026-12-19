@@ -2,10 +2,10 @@
   "version": 1,
   "summary": {
     "icons": 261,
-    "families": 191,
-    "standalone": 70,
-    "variants": 1216,
-    "mono": 191
+    "families": 192,
+    "standalone": 69,
+    "variants": 1221,
+    "mono": 192
   },
   "icons": {
     "5699:14924": {
@@ -1209,14 +1209,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/10040-10367.svg",
-          "sha256": "01e7c57fb21d41061dff5e9ff3ca43d35917f9dc4b88848878bf9da72d373cd6"
+          "sha256": "fe48f63075fae7012d18bae1da2c438dfa3c0e453d91928a21afc9bb9fba0888"
         },
         "10040:10451": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/10040-10451.svg",
-          "sha256": "98f474c0ff7aa795da09bc35738400ee9d24d4dd3219e38cd6739e2585088c00"
+          "sha256": "62a0d490e5a0190df55064334f0937b8c280ed313d91de2d7508e1cf69c31066"
         },
         "10040:10400": {
           "label": "small",
@@ -1244,13 +1244,13 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-14374.svg",
-          "sha256": "91cdc753e040af1cbc02a0ec5d08fce11789f223b6fa476149fbb87843966dc0"
+          "sha256": "26963bd15db3b85c3689240805cee1cde9018d4170fe43578e729a0ca17e8a08"
         }
       }
     },
     "10120:10791": {
-      "name": "Выгрузка данных ",
-      "title": "Выгрузка данных ",
+      "name": "Выгрузка данных",
+      "title": "Выгрузка данных",
       "category": "Интерфейс",
       "keywords": [
         "Папка"
@@ -1920,14 +1920,14 @@
           "width": 24,
           "height": 24,
           "file": "assets/variants/5834-12733.svg",
-          "sha256": "e1e4f90f9a5caa709a74dca7daefdbde09d6fe333e807ea0e2d3f442ee3bb5bd"
+          "sha256": "b4f1db871a0ca4fef06779a73db27395b0094cf4412f84acdda8c1e25fdaf65a"
         },
         "5835:12836": {
           "label": "small-outline",
           "width": 24,
           "height": 24,
           "file": "assets/variants/5835-12836.svg",
-          "sha256": "168bed67a38f95c61cf2c6e398130d3abfd056bb3e5b3e5478e9ca56301bf01b"
+          "sha256": "edb7ab74f8d343b4d8999ecd2c7b1f2dc3dd030690325c8c067a81c7c96268a2"
         },
         "15013:16173": {
           "label": "mono",
@@ -2257,14 +2257,14 @@
           "width": 24,
           "height": 24,
           "file": "assets/variants/5703-15349.svg",
-          "sha256": "96abb63fa467b97156f34522af34c212ced6881016d29977cc2fb8b0ab988823"
+          "sha256": "aad41bcabf0e741e1be630dfc5ee742e8fba8ec1cc04f9707e7c87b70be606bd"
         },
         "5792:12245": {
           "label": "small-outline",
           "width": 24,
           "height": 24,
           "file": "assets/variants/5792-12245.svg",
-          "sha256": "144b331b001295701908fe788e4f9670c4a38f51d282a2a049d51310ad11da9c"
+          "sha256": "8827578dd150dc1707be5462fc89e4a61aa8071a2edf8654881fec5c8f452c27"
         },
         "15013:16278": {
           "label": "mono",
@@ -2299,14 +2299,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5126.svg",
-          "sha256": "6d787fb2ec96ee1985dffaa1bf6d164570d2a8972e9217363a793a3687cb7b28"
+          "sha256": "48845528b003cbc5c98f6fc1177e1aa93c6d0c89861a79a07ec898598496db3f"
         },
         "5833:11882": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/5833-11882.svg",
-          "sha256": "136affbdeb768a8bcc67f9fde7b9d24ef7c74f66513d4f86d0020fb7c1be1200"
+          "sha256": "9a7a85e3481935ec0fc84bd4b763bcc9989361d9e37ac35a9a69f876454d6b14"
         },
         "5833:11846": {
           "label": "small",
@@ -2980,14 +2980,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5879.svg",
-          "sha256": "b6d951fec42945888cac9880613915526c3cef2e83be55f79e6ac32e8ea365a3"
+          "sha256": "b8faa10a737554b1fa2ecc2a3c123c2b530eaa29729c9dafc4a9e10ce6328fa2"
         },
         "10017:10376": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/10017-10376.svg",
-          "sha256": "8c01f2101abc109ae62191af834464c3e99b5159920feda9576fc7dcf16994af"
+          "sha256": "95e561804799bf7c400dfdedd22949d2f7badea0a10103a2fe7ebb1c85f8c688"
         },
         "10017:10397": {
           "label": "small",
@@ -3015,7 +3015,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-14207.svg",
-          "sha256": "b6d951fec42945888cac9880613915526c3cef2e83be55f79e6ac32e8ea365a3"
+          "sha256": "b8faa10a737554b1fa2ecc2a3c123c2b530eaa29729c9dafc4a9e10ce6328fa2"
         }
       }
     },
@@ -3198,14 +3198,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/6788-10982.svg",
-          "sha256": "e904bffe0cbb15b35b81914184e9934ccb334b6a3a14bf6ef6186f5bafb0ba0f"
+          "sha256": "92851ced54ba886bb53e37e47bb1bcf6a7c4d891f378697e801258980f9d27a4"
         },
         "6788:11011": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/6788-11011.svg",
-          "sha256": "15a49e214b7bf604c50a9b08d3990bb417f60d5ced8855896efce5c550699c53"
+          "sha256": "b145c4b93c2728e86a1d6b06e74bb4d59e4815cb62ff8861e78ea295e420bcff"
         },
         "6788:11040": {
           "label": "small",
@@ -3233,7 +3233,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-12207.svg",
-          "sha256": "e904bffe0cbb15b35b81914184e9934ccb334b6a3a14bf6ef6186f5bafb0ba0f"
+          "sha256": "92851ced54ba886bb53e37e47bb1bcf6a7c4d891f378697e801258980f9d27a4"
         }
       }
     },
@@ -3303,14 +3303,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5132.svg",
-          "sha256": "780ed27825b5deed6a77b786c4371bb4fd56bb0c77edebd2f17d1f52dd1970f0"
+          "sha256": "493c221a97c988ed94949ec19f604000698b254f372a480085c8a825665a9bcb"
         },
         "5833:12120": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/5833-12120.svg",
-          "sha256": "c0ecd902ef27573653f76db7dc6d5006dbe0339ab4a2d281b2e07411b8b14e34"
+          "sha256": "1d4a408882a805e015ce0e1f0a6cab365c855c43c3705f68a840364c8861aa35"
         },
         "5833:12029": {
           "label": "small",
@@ -3338,7 +3338,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-13118.svg",
-          "sha256": "36a801ce5ed281ce7fc558caa14d6e91ac6105c6cca5d7fdaec4ac646ccc84d2"
+          "sha256": "62f6a5fb09b0dc91c7a9f62d04e10de1f590d219c9b5f51e7076941604a3cc99"
         }
       }
     },
@@ -3574,14 +3574,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5889.svg",
-          "sha256": "86c08269e3c1ef8be7722a84faa07c19a9c4e8d16b01fb77c73e638e8fe4b1f4"
+          "sha256": "8b57804e9281d3371f197bf1efdc170808b3e1fd95149e7e66dad33e0e946183"
         },
         "9750:10656": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/9750-10656.svg",
-          "sha256": "27e096e99165553d904c4496ae150060ae599865bf6a08812c752cc145cf8db6"
+          "sha256": "e98e7d5ba56250efbcf68f20d9584fb8406d57989971589402c979d80604346f"
         },
         "5418:17123": {
           "label": "small",
@@ -3609,7 +3609,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-13571.svg",
-          "sha256": "eacaa1e1108d9162be563296de378347f0a1cb31206160e55c476a75974596ca"
+          "sha256": "526c5e28e766ce5dab7a19450f7958ece3eef6dd7b0e55fe3581c3d3624b515d"
         }
       }
     },
@@ -3876,14 +3876,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/7803-11145.svg",
-          "sha256": "f25f66e1d5c14d0b7c1909c2f735cfe4fe0a33e9c1a6b816e0b470e8b40295cd"
+          "sha256": "2069dbe2efaadd4e511e3acad14e8286c912efefbd4794830ff976f7ca84aaa9"
         },
         "7803:11164": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/7803-11164.svg",
-          "sha256": "f133de6cf3cf42cc2ba3578ff06c884a95ed621c1e4be2ecca97f2c6d3f28448"
+          "sha256": "b9eaff376c10bea5a95b150de44301f0c2cf97c56d46740ea9ccf097e02aa5b1"
         },
         "7803:11182": {
           "label": "small",
@@ -4012,14 +4012,14 @@
           "width": 24,
           "height": 24,
           "file": "assets/variants/15086-14670.svg",
-          "sha256": "77feeee053c2ab7368b4f2b18fde71ff5ae1a3e6a214766895c8dbb399c4120c"
+          "sha256": "881a7443c4e55606507cfe0b72215c2b821f707be227677439a7aefb63146471"
         },
         "15086:14674": {
           "label": "small-outline",
           "width": 24,
           "height": 24,
           "file": "assets/variants/15086-14674.svg",
-          "sha256": "363bb23a73c7fadb8906aa295b674b41c78f38673a0fa17cba17f11cee61dfb0"
+          "sha256": "f461dc0f9c9ec77f72a44b346d9c6ebb69cdf31509faa8ef0120000b4bdfc6f4"
         },
         "15086:14679": {
           "label": "mono",
@@ -4087,23 +4087,6 @@
           "height": 56,
           "file": "assets/variants/2321-2298.svg",
           "sha256": "527fc63cd95d51c4b5353256708bb155b136ff3dc3af5c77551f6a0427f5afeb"
-        }
-      }
-    },
-    "6018:11519": {
-      "name": "Наряды-допуски",
-      "title": "Наряды-допуски",
-      "category": "Документы",
-      "keywords": [
-        "Наряды-допуски"
-      ],
-      "variants": {
-        "6018:11519": {
-          "label": "base",
-          "width": 56,
-          "height": 56,
-          "file": "assets/variants/6018-11519.svg",
-          "sha256": "3448ef702ceed16fa9f0234d9873b42f1e5be238f62b62fe097200cc14e5d414"
         }
       }
     },
@@ -5681,14 +5664,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5873.svg",
-          "sha256": "d38fdc01a95772662705e78ded80a051bcf2e5f67332bdfa26d9ca0757ad71a8"
+          "sha256": "70c3e519871794f8fb133092cd0a02c5baf3c58a0316b208f8d2e3577dbd5954"
         },
         "10036:10339": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/10036-10339.svg",
-          "sha256": "4c77fc9d5b656ef94ee5634f937de7242b138b25da7c258f129bcfe0d501a869"
+          "sha256": "c4329da0d74a268a5babdbc3809d2c64fa2fc935e43bee83a2d003d763924264"
         },
         "10036:10349": {
           "label": "small",
@@ -5716,7 +5699,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-14352.svg",
-          "sha256": "de3c271bde4aba7f0a46d7e831f5e1e771ffbe29c420ed8f0ee7a65c18e3c463"
+          "sha256": "3f11e2cdf9768515ef4810a8caaf68ef42720d1a020765ecad7fbb74890ee7ce"
         }
       }
     },
@@ -5840,14 +5823,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/3773-6293.svg",
-          "sha256": "6d4c9ede80e805671e3f34e44a7bd975775b4480216d6a04f9c12fee9ac0217d"
+          "sha256": "8f0931560aa0ef80c5b1aea8d19eeec23289c63a94eca96246bf433bec5a9515"
         },
         "9693:11121": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/9693-11121.svg",
-          "sha256": "a2295c9d889c99411c5217879ca286070f7f371930c058bf4db28ff224470316"
+          "sha256": "783a818eb9a16f89ab4435ba35663308403c925201f9619b025d13ef54062dc1"
         },
         "9694:10366": {
           "label": "small",
@@ -5875,7 +5858,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-13335.svg",
-          "sha256": "1d9952519497783db72712c4d29caeeee2ec58f9e016185e9cbba324ba408fa1"
+          "sha256": "7d8ed47171e9cd7c179d8a97f78fcf6c39a2185fb5bf24445d014f4791e88923"
         }
       }
     },
@@ -6070,14 +6053,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/4410-6559.svg",
-          "sha256": "c78587d7e4e1699cd11bc95266e36c6ddc9879713325465b1338da611cb1d02e"
+          "sha256": "d752eef51f04b712b386aee448c05c6c3a264f77f52ef5d5cc3206ae462f6662"
         },
         "5613:12680": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/5613-12680.svg",
-          "sha256": "28208683dc620d4bc2263486b67d658befc709a90dc11d465c4270b32bba8bcb"
+          "sha256": "264581ade2cb450fe6d106b898ea5c9e09c278cb43b96fd8e54a59e1ecb92bba"
         },
         "5418:17105": {
           "label": "small",
@@ -6105,7 +6088,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-11421.svg",
-          "sha256": "c78587d7e4e1699cd11bc95266e36c6ddc9879713325465b1338da611cb1d02e"
+          "sha256": "d752eef51f04b712b386aee448c05c6c3a264f77f52ef5d5cc3206ae462f6662"
         }
       }
     },
@@ -6175,14 +6158,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/3773-6245.svg",
-          "sha256": "a02e6b4c3f91d9c4c48a39538e6917e0bc60fc0e761365022a9dd2629915e9f1"
+          "sha256": "3fe675c125c59779cfd92a88d3c3e91dc2910e5f8fd354c5e3c15fe1c04aea23"
         },
         "10051:10533": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/10051-10533.svg",
-          "sha256": "0a7813d961cead74ec6e88edc66dec38197a0527b1d13494fd7cbc4b73bf36f4"
+          "sha256": "9ef75c01157cc2e2715ee8ee46075ec77894aeea333abad0b46550a96d31cf29"
         },
         "10051:10545": {
           "label": "small",
@@ -6210,7 +6193,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-14505.svg",
-          "sha256": "a02e6b4c3f91d9c4c48a39538e6917e0bc60fc0e761365022a9dd2629915e9f1"
+          "sha256": "1d3e07ac92dba872a5d78cd78edd096d9d7907c837bf403a7f152ceee29611f2"
         }
       }
     },
@@ -6241,7 +6224,7 @@
           "width": 24,
           "height": 24,
           "file": "assets/variants/8016-11283.svg",
-          "sha256": "4c4896b86b21634ce1d2f3ed1f0ffc92cffec1a75d60c1937a88c018bce754e7"
+          "sha256": "e6e4cd9af02b7228957efaf92532cf56377376aba7379661b9318a7a657e786e"
         },
         "8016:11287": {
           "label": "small-outline",
@@ -6551,14 +6534,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5185.svg",
-          "sha256": "11d89c84539d3a4daf38d9a73d7c4f2576f11c4a80efe000dc665f40a549d389"
+          "sha256": "4d65c318efc5777ef8728ca71dff265a1c8a0866de9742275d9fba18ec25f331"
         },
         "5746:12348": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/5746-12348.svg",
-          "sha256": "8a5907a4d9bc3b115f41625f50e646557fbb9b4eb82b4aae6bb635b2ecfa203f"
+          "sha256": "89cd21829f1ee29b427de5129d4fff523d0839b4974523ce4ff1df407b5af6fe"
         },
         "5746:12274": {
           "label": "small",
@@ -6586,7 +6569,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-12126.svg",
-          "sha256": "11d89c84539d3a4daf38d9a73d7c4f2576f11c4a80efe000dc665f40a549d389"
+          "sha256": "4d65c318efc5777ef8728ca71dff265a1c8a0866de9742275d9fba18ec25f331"
         }
       }
     },
@@ -6658,14 +6641,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/10051-10465.svg",
-          "sha256": "25b37cad96ed7d3d24adb0e742828523850e9bf9242c601f87e460e4370f38f3"
+          "sha256": "0687864ed6955485ff9ae1df689eff9c2b712075cb21e1aaeb3cdd99d8512558"
         },
         "10051:10410": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/10051-10410.svg",
-          "sha256": "a31a8e0f6b80be5758434392dba23f0c11f9ec5d7a4cfe26b9a113e1102b1e55"
+          "sha256": "dfb94a1e2df017ed9f9ebf6aa1118b42aa807936fcd5821bc3cd3ec295a66ab0"
         },
         "10051:10436": {
           "label": "small",
@@ -6693,7 +6676,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-14460.svg",
-          "sha256": "25b37cad96ed7d3d24adb0e742828523850e9bf9242c601f87e460e4370f38f3"
+          "sha256": "0687864ed6955485ff9ae1df689eff9c2b712075cb21e1aaeb3cdd99d8512558"
         }
       }
     },
@@ -6710,14 +6693,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/9696-10364.svg",
-          "sha256": "d609f4e5f2282d89a47cf0d865eb3bc1204f1caceb835b3c86b47acc78fb048e"
+          "sha256": "51012ae47fdd672b0c191f79b82ace38f289301fe9fc078c057614bece7d2e1c"
         },
         "9696:10392": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/9696-10392.svg",
-          "sha256": "dd126cc5c7c31c2a8cc5aa52f236a6a4c7ac908438dfd553aa06a92e4ee0bdc5"
+          "sha256": "9700c2e8983aca0d4c75519cde63078130d2e067a2789709548f97982992a905"
         },
         "9696:10336": {
           "label": "small",
@@ -6745,7 +6728,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-13388.svg",
-          "sha256": "d609f4e5f2282d89a47cf0d865eb3bc1204f1caceb835b3c86b47acc78fb048e"
+          "sha256": "51012ae47fdd672b0c191f79b82ace38f289301fe9fc078c057614bece7d2e1c"
         }
       }
     },
@@ -7069,14 +7052,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/1460-5549.svg",
-          "sha256": "b181bb7c091bffd7820db1a1017815f864b798097733e01b5919c0735d84843c"
+          "sha256": "8a7b1bfb76c3713b2b674805af2e6a8d6cbeeabe82232f0ba3240c5fd8cf051d"
         },
         "9688:10858": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/9688-10858.svg",
-          "sha256": "d10b5989dd13db741f1ec556314f68a71851fb81cff4cf35b847a40f8a5cb4cb"
+          "sha256": "0d35bc19a4e72e15a63c02eb3111c1867f4279a69cff493074394a78ad5acdbe"
         },
         "9688:10873": {
           "label": "small",
@@ -7104,7 +7087,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-13301.svg",
-          "sha256": "9acfa705d50073981b27540f5c4f2f3e7148e5a35662ee059f033a44800ab1ad"
+          "sha256": "4be0375208db4ce672b093b47139d99f50b7a1edde83d1a666314bb831ac7ae9"
         }
       }
     },
@@ -7573,14 +7556,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/6085-11434.svg",
-          "sha256": "e6503fd3cd3d07df08d1e17fe1befcef568065ee485e837398494b21767d1ad6"
+          "sha256": "e6c66ae8f5316d3a455c3a28ce612daa3516e1dd23d3f03fcda116c32365be91"
         },
         "7869:11169": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/7869-11169.svg",
-          "sha256": "9a02a0a1b7fdbf39f4e242a3e8e38db50d8a2b294c1d65c3221dc8c666b36f6e"
+          "sha256": "7842a5849321d2d94445179c18a8cfb9f00a48e7cd895bbfc8fa0bcf5e6ecde2"
         },
         "5418:17247": {
           "label": "small",
@@ -7608,7 +7591,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-12618.svg",
-          "sha256": "e26565829314486363de9f2ffc9eb5fe41b2443382b27250b171cf980a0c9fca"
+          "sha256": "36a2d1e6f5c812deb09707a7e2647f85b2fc454e16516deeda62c947041d2a3c"
         }
       }
     },
@@ -8329,7 +8312,7 @@
           "width": 24,
           "height": 24,
           "file": "assets/variants/9519-13801.svg",
-          "sha256": "b924019b82aa5678617f555ae184ed348c536863d27a831a2a178ef1df10c9d0"
+          "sha256": "3a83c383b9f3411d63044f0828d1693f8ebb5240f9b289473c79cabde4db07a4"
         },
         "15013:16463": {
           "label": "small-outline",
@@ -8568,40 +8551,41 @@
       }
     },
     "16999:14987": {
-      "name": "Транспортная накладная",
-      "title": "Транспортная накладная",
+      "name": "Наряды-допуски",
+      "title": "Наряды-допуски",
       "category": "Документы",
       "keywords": [
-        "ЭТРН"
+        "Разрешения",
+        "регламент"
       ],
       "variants": {
-        "16999:14988": {
+        "6018:11519": {
           "label": "base",
           "width": 56,
           "height": 56,
-          "file": "assets/variants/16999-14988.svg",
-          "sha256": "489681f31897df32bdf47d21d75f3f4f915f0d15d348fba5c28ad5eca53ddead"
+          "file": "assets/variants/6018-11519.svg",
+          "sha256": "3448ef702ceed16fa9f0234d9873b42f1e5be238f62b62fe097200cc14e5d414"
         },
         "16999:15011": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/16999-15011.svg",
-          "sha256": "2df996c337ae07b2cc09b1206959304db171c7c405a48b2132896a628def7d05"
+          "sha256": "a19f22ea0df4b013c37acb3b91d39d76a9922510e470ee39d5ee81bff21826bc"
         },
-        "16999:15033": {
+        "17593:11886": {
           "label": "small",
           "width": 24,
           "height": 24,
-          "file": "assets/variants/16999-15033.svg",
-          "sha256": "c0a3ce6987657c9c202fb23afc8c57cee4196c4eaeea71c23d7bc24efdba42c3"
+          "file": "assets/variants/17593-11886.svg",
+          "sha256": "0526b36ba28c76b206b2dbda575f11afec97ce623931c9cd1a0723d4c1091a76"
         },
         "16999:15044": {
           "label": "small-outline",
           "width": 24,
           "height": 24,
           "file": "assets/variants/16999-15044.svg",
-          "sha256": "f97b7378c29703f83fa4c028f58503aa2aba9aa1682c3f1bcab31b0d1c55378e"
+          "sha256": "42817078257fe9bd80d4e7c2a65e4792f1ee4c86dd12396c13086628af8f7add"
         },
         "16999:15055": {
           "label": "mono",
@@ -8610,12 +8594,12 @@
           "file": "assets/variants/16999-15055.svg",
           "sha256": "a5aa13e42985a4548cd93362255be8b9580bca4afddcc69bbeb58f4ff23ddc27"
         },
-        "16999:15066": {
+        "17593:11923": {
           "label": "3d",
           "width": 56,
           "height": 56,
-          "file": "assets/variants/16999-15066.svg",
-          "sha256": "bf9ac7cb84deb040b1562c95acd35e87f78e05820339c3846af0531b3b548d7f"
+          "file": "assets/variants/17593-11923.svg",
+          "sha256": "4bb8215dcf9020fa6fe222e87469dc69e0d9a72928aed7d90bd75f80027f4838"
         }
       }
     },
@@ -9142,14 +9126,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5156.svg",
-          "sha256": "d778b212ccdb60d4d066b59765d53a02b8967fe852bf7db3c7e6dfc1cf5080c1"
+          "sha256": "771a437761c85d865b2c46e36e6c9192a48874460b2b79d55b87ac07d8e54458"
         },
         "5693:13485": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/5693-13485.svg",
-          "sha256": "c2bc503ec327a814a8c3fe6f8b1b882b0fd8914485e344883959404e1d63596a"
+          "sha256": "f46347915c92d442eecfa6992d9acc848687078d18961c07f41650985024b781"
         },
         "5418:17015": {
           "label": "small",
@@ -9247,14 +9231,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5149.svg",
-          "sha256": "c576fc12fd1c8dd3e9e9ee7f75ea65ea70d19573828054fe20475c7264fa9aa1"
+          "sha256": "9bd3d2f189eb3413d0ac96574550854142711e411a0f10756d192490d2858a40"
         },
         "5589:12924": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/5589-12924.svg",
-          "sha256": "dd96d7c9e80cadec84d96a0320e0a4d3e1fedda84569af7979002f3fc17e8df4"
+          "sha256": "877560b0539b1b3805b8a05e0582370eb4121ba2048c878ec8f76c312199ad4f"
         },
         "5418:17099": {
           "label": "small",
@@ -9409,14 +9393,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5176.svg",
-          "sha256": "2202f506b51d80f465579d48b7efcf5249518cbb8ce08aeab487fe87878f5b29"
+          "sha256": "4a9ea917790cc9e8126dcb467b762de420ac5c67c4228b14a19654f5264d8907"
         },
         "5743:11816": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/5743-11816.svg",
-          "sha256": "b985366b24827b3d618a6dae271ab4f7d6640dcf7a13afccae68ca1af852053b"
+          "sha256": "0abce31776d8daf0593c90928381c05f80e871233744a05e14775521338a4e45"
         },
         "5743:11788": {
           "label": "small",
@@ -9479,14 +9463,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/483-5119.svg",
-          "sha256": "a352d734d490339a67091c52ccd3d93cd747c31a7d3305c70e076d056a034ce9"
+          "sha256": "01fd8b543af4d83b64357920487b42a44512e0b918ab8d40897b9456f8c78e60"
         },
         "5833:12416": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/5833-12416.svg",
-          "sha256": "97e4f114111c6df8b62e2863e4d246f32dce8e0881753cc5c0ed1030de2acdf5"
+          "sha256": "60592bfbbb3089862cb15f5021bf0bc30485dab132813158c55c96c634f12870"
         },
         "5833:12330": {
           "label": "small",
@@ -9514,7 +9498,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-13042.svg",
-          "sha256": "a352d734d490339a67091c52ccd3d93cd747c31a7d3305c70e076d056a034ce9"
+          "sha256": "01fd8b543af4d83b64357920487b42a44512e0b918ab8d40897b9456f8c78e60"
         }
       }
     },
@@ -10131,14 +10115,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/729-46.svg",
-          "sha256": "963f85faaac97e83c84aaa493febbe1731d45feb0caba42e282ee4d9fca2c86d"
+          "sha256": "c7b85b90d9578311ae0a0759002cef3ff7f4521758d0c7c5d7c6d7fa8a04b66c"
         },
         "6788:11094": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/6788-11094.svg",
-          "sha256": "21f86fe70361f683ad5cb0302d81f8b65de9e3023be780931904aecf4477b880"
+          "sha256": "c7915075e6b5add1918c48e938e0d5af05af06daeb642919147fd3129b9eec90"
         },
         "5418:17115": {
           "label": "small",
@@ -10929,14 +10913,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/690-1668.svg",
-          "sha256": "83f09d867fe9beb55ce52fd1779726d9bd72e98f18b6200180102a245ff93876"
+          "sha256": "08da964d8d8a83076ae71ad0e248a16574a7737c819df94a95f6ce51a61285a3"
         },
         "10032:10704": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/10032-10704.svg",
-          "sha256": "841bd7d9ebb1ed20d01bcde338281a25c8e312e38cf57a10c17f0d8445bd1c6f"
+          "sha256": "055ed72069fe2406451fa0fbb1be2b25047b1323539830a63b9f13c4364925d7"
         },
         "10032:10672": {
           "label": "small",
@@ -10964,7 +10948,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-14312.svg",
-          "sha256": "83f09d867fe9beb55ce52fd1779726d9bd72e98f18b6200180102a245ff93876"
+          "sha256": "08da964d8d8a83076ae71ad0e248a16574a7737c819df94a95f6ce51a61285a3"
         }
       }
     },
@@ -10981,14 +10965,14 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/690-1669.svg",
-          "sha256": "2f764d78bb725dc70ed90cacdc8515922b65d21f1b5b1338897635467c3ef7c0"
+          "sha256": "33aa08bd77d66c5148049167ad344818eaabb986b6986c74a8881548f9fca6cd"
         },
         "10032:10766": {
           "label": "outline",
           "width": 56,
           "height": 56,
           "file": "assets/variants/10032-10766.svg",
-          "sha256": "2d3d1dc6f402038ae2132e7aba0c5d79d97bf47bb42878b59622e80b0f15f63a"
+          "sha256": "885186d0486701c8ab44c320ea314035a4d5f56cba43f318eb389e6fc0d0e6ba"
         },
         "10032:10782": {
           "label": "small",
@@ -11016,7 +11000,7 @@
           "width": 56,
           "height": 56,
           "file": "assets/variants/15013-14333.svg",
-          "sha256": "2f764d78bb725dc70ed90cacdc8515922b65d21f1b5b1338897635467c3ef7c0"
+          "sha256": "33aa08bd77d66c5148049167ad344818eaabb986b6986c74a8881548f9fca6cd"
         }
       }
     },
@@ -11465,7 +11449,59 @@
           "sha256": "036d927e65af5ece7157f42087ff68e4cbf04258109125e5d374067c9beffc5a"
         }
       }
+    },
+    "17593:11737": {
+      "name": "Транспортная накладная",
+      "title": "Транспортная накладная",
+      "category": "Документы",
+      "keywords": [
+        "ЭТРН"
+      ],
+      "variants": {
+        "17593:11738": {
+          "label": "base",
+          "width": 56,
+          "height": 56,
+          "file": "assets/variants/17593-11738.svg",
+          "sha256": "639e0ebb1a79e81e148f8dff914f2bc53a3e5ba912e4f223078be72aa83b8967"
+        },
+        "17593:11751": {
+          "label": "outline",
+          "width": 56,
+          "height": 56,
+          "file": "assets/variants/17593-11751.svg",
+          "sha256": "5d5b4d8705289027cc47bfcae0159b2b7785869b7e9fa0c13149c3196d71ff8b"
+        },
+        "17593:11769": {
+          "label": "small",
+          "width": 24,
+          "height": 24,
+          "file": "assets/variants/17593-11769.svg",
+          "sha256": "41bafa70839de42752af77241d47e77228fc4fc07705685a8dac583956b3ca30"
+        },
+        "17593:11785": {
+          "label": "small-outline",
+          "width": 24,
+          "height": 24,
+          "file": "assets/variants/17593-11785.svg",
+          "sha256": "f97b7378c29703f83fa4c028f58503aa2aba9aa1682c3f1bcab31b0d1c55378e"
+        },
+        "17593:11798": {
+          "label": "mono",
+          "width": 24,
+          "height": 24,
+          "file": "assets/variants/17593-11798.svg",
+          "sha256": "a5aa13e42985a4548cd93362255be8b9580bca4afddcc69bbeb58f4ff23ddc27"
+        },
+        "17593:11813": {
+          "label": "3d",
+          "width": 56,
+          "height": 56,
+          "file": "assets/variants/17593-11813.svg",
+          "sha256": "43c92096aa42b22275323af5cf88877b83f710b85d56c4df411f31d990e61e9d"
+        }
+      }
     }
   },
-  "catalogSha256": "15aabb79365e6276a6f5127506a3e3de4122ebe32392b0590c697d92f528d20c"
+  "catalogSha256": "5de2dacf158358b29bd1965428f80e7c08c2bb7972777309bc83cb63ac498702"
 }
